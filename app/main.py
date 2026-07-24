@@ -294,6 +294,12 @@ def page_recommendations():
     st.caption("Explainable, ranked actions generated from SQL + ML + optimization outputs")
 
     rec_path = Path(REPORTS_DIR) / "ai_recommendations.json"
+
+    st.write("REPORTS_DIR:", REPORTS_DIR)
+    st.write("Current Directory:", Path.cwd())
+    st.write("Recommendation Path:", rec_path)
+    st.write("Exists:", rec_path.exists())
+
     if not rec_path.exists():
         st.warning("No recommendations found. Run `python -m src.recommendations.engine` first.")
         return
