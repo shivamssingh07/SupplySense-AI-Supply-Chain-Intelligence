@@ -22,7 +22,10 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 from src.config.settings import DB_PATH, REPORTS_DIR
-from run_pipeline import main as build_pipeline
+from src.database.load_duckdb import build_database
+
+if not Path(DB_PATH).exists():
+    build_database()
 from pathlib import Path
 
 if not Path(DB_PATH).exists():

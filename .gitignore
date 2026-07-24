@@ -126,3 +126,15 @@ data/interim/
 # -----------------------------
 .AppleDouble
 .LSOverride
+
+# CatBoost
+catboost_info/
+
+# TensorBoard
+events.out.tfevents*
+
+# ML outputs
+*.pkl
+*.joblib
+*.model
+*.bin
