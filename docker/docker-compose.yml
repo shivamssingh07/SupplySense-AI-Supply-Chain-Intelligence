@@ -1,0 +1,34 @@
+version: "3.9"
+
+services:
+  pipeline:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.pipeline
+    volumes:
+      - ../data:/data_repo/data:ro       # existing CSVs, read-only — pipeline never writes here
+      - db-volume:/app/database           # DuckDB file, shared with the app service
+      - reports-volume:/app/reports
+      - models-volume:/app/models/trained
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.app
+    ports:
+      - "8501:8501"
+    volumes:
+      - db-volume:/app/database:ro
+      - reports-volume:/app/reports:ro
+      - models-volume:/app/models/trained:ro
+    depends_on:
+      - pipeline
+    environment:
+      - PYTHONUNBUFFERED=1
+
+volumes:
+  db-volume:
+  reports-volume:
+  models-volume:

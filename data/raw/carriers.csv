@@ -1,0 +1,26 @@
+carrier_id,carrier_name,mode,on_time_rate
+1,"Perry, Gonzalez and Frank Logistics",Air,0.773
+2,Morris Inc Logistics,Road,0.843
+3,"Silva, Tucker and Edwards Logistics",Rail,0.809
+4,"Simmons, Richmond and Reynolds Logistics",Sea,0.844
+5,Harris and Sons Logistics,Road,0.818
+6,"Nguyen, Bradshaw and Cook Logistics",Air,0.96
+7,"Harrison, Bradshaw and Davis Logistics",Road,0.784
+8,"White, Garcia and Harper Logistics",Road,0.948
+9,Thompson-Jacobs Logistics,Air,0.87
+10,Bruce LLC Logistics,Road,0.919
+11,"Bennett, Martin and Johnson Logistics",Road,0.946
+12,Moran-Woods Logistics,Road,0.821
+13,Johnson-Johnson Logistics,Road,0.787
+14,Zamora-Rivera Logistics,Air,0.957
+15,Hernandez-White Logistics,Sea,0.806
+16,Logan-Ramirez Logistics,Road,0.806
+17,Bond-Banks Logistics,Road,0.856
+18,"Dean, Martin and Clements Logistics",Air,0.78
+19,Colon-Conley Logistics,Road,0.828
+20,Roberts-Johnson Logistics,Rail,0.873
+21,York LLC Logistics,Sea,0.947
+22,Turner PLC Logistics,Road,0.766
+23,Powers-Stevens Logistics,Road,0.96
+24,Martin LLC Logistics,Road,0.859
+25,Harrell LLC Logistics,Road,0.94

@@ -1,0 +1,128 @@
+# ==========================================================
+# SupplySense AI - .gitignore
+# ==========================================================
+
+# -----------------------------
+# Virtual Environment
+# -----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -----------------------------
+# Python Cache
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# -----------------------------
+# Pytest
+# -----------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# Jupyter Notebook
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Build Files
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+.env.*
+
+# -----------------------------
+# IDE
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# OS Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Streamlit Secrets
+# -----------------------------
+.streamlit/secrets.toml
+
+# -----------------------------
+# Logs
+# -----------------------------
+logs/
+*.log
+
+# -----------------------------
+# Databases
+# -----------------------------
+database/*.duckdb
+database/*.db
+*.sqlite
+*.sqlite3
+
+# -----------------------------
+# Trained Models
+# -----------------------------
+models/trained/
+models/*.joblib
+models/*.pkl
+models/*.pickle
+models/*.h5
+models/*.onnx
+
+# -----------------------------
+# Generated Reports
+# -----------------------------
+reports/*.csv
+reports/*.json
+reports/ml_results/
+reports/figures/
+reports/charts/
+
+# -----------------------------
+# Generated Data
+# (Regenerated using run_pipeline.py)
+# -----------------------------
+data/processed/
+data/interim/
+
+# OPTIONAL:
+# Uncomment below if raw data is generated every run
+# data/raw/
+
+# -----------------------------
+# Temporary Files
+# -----------------------------
+*.tmp
+*.bak
+*.swp
+
+# -----------------------------
+# Large Files
+# -----------------------------
+*.zip
+*.7z
+*.rar
+
+# -----------------------------
+# Mac/Linux
+# -----------------------------
+.AppleDouble
+.LSOverride

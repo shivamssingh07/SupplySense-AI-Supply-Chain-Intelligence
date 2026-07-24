@@ -1,0 +1,50 @@
+region_id,country_id,region_name,latitude,longitude
+1,1,USA-South Dakota,-2.3346,121.9233
+2,1,USA-Delaware,28.6842,-137.9797
+3,2,Canada-Lake Joshuabury,62.0747,88.7875
+4,2,Canada-Lake Curtis,39.3277,-126.4414
+5,2,Canada-New Roberttown,-0.9537,-43.9287
+6,2,Canada-East Jessetown,56.2118,48.9141
+7,3,Mexico-Lake Debra,-1.7903,-92.7388
+8,3,Mexico-Robinsonshire,11.5502,-148.3021
+9,3,Mexico-Lisatown,44.3157,44.7659
+10,4,UK-Lake Roberto,35.9705,-49.4612
+11,4,UK-Ericmouth,61.4838,133.6612
+12,4,UK-North Noahstad,38.406,-103.8228
+13,4,UK-Cassandraton,1.0065,-155.1067
+14,5,Germany-Herrerafurt,26.9659,83.2191
+15,5,Germany-New Kellystad,61.1012,-59.2194
+16,5,Germany-Lake Chad,-10.5448,-10.351
+17,6,France-Port Keith,-32.2634,-125.8267
+18,6,France-Port Jesseville,2.0846,-92.8508
+19,7,Netherlands-Ramirezstad,-2.5418,113.1106
+20,7,Netherlands-West Michael,29.0318,-63.7953
+21,7,Netherlands-Jacquelineland,44.8712,103.6199
+22,8,India-New Jessica,-8.5026,-71.9684
+23,8,India-South Noah,26.8995,-122.4842
+24,8,India-Lake Mark,-31.011,-167.4968
+25,8,India-East Lydiamouth,39.4309,56.0493
+26,9,China-Adamsborough,38.6875,-13.9686
+27,9,China-Jasonfort,13.2489,-122.469
+28,9,China-Wilkersonmouth,-41.2564,57.257
+29,10,Japan-West Donald,1.5315,22.1803
+30,10,Japan-Juliechester,36.7999,45.8042
+31,10,Japan-Coxberg,11.4295,20.1304
+32,10,Japan-Daviston,-18.526,-159.5219
+33,11,Vietnam-East Courtneychester,-29.2498,-31.1003
+34,11,Vietnam-South Patrickmouth,47.4084,-90.4606
+35,11,Vietnam-Tashatown,-48.0037,-74.3295
+36,12,Singapore-Lake Nicoleview,-19.7687,55.0516
+37,12,Singapore-Danielchester,11.8439,96.5254
+38,12,Singapore-South Aaron,24.7176,-31.8285
+39,13,Brazil-Teresaburgh,-34.9632,-162.2779
+40,13,Brazil-Port Colleenhaven,-44.1943,75.6022
+41,13,Brazil-East Nathaniel,0.4253,-115.1676
+42,14,Australia-New Stephanie,5.1254,-118.2139
+43,14,Australia-New Mariotown,28.5584,-18.3069
+44,14,Australia-West Natashaport,-9.2775,-67.4859
+45,14,Australia-North John,20.6339,-46.9837
+46,15,UAE-North Jessicaland,-40.8393,157.0452
+47,15,UAE-East Donna,54.0297,67.9004
+48,15,UAE-West Allison,-23.0956,159.52
+49,15,UAE-Brandtside,38.4501,73.7427

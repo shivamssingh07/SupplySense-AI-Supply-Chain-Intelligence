@@ -1,0 +1,251 @@
+vehicle_id,carrier_id,vehicle_type,capacity_kg
+1,23,Van,40000
+2,3,Truck-Small,15000
+3,22,Van,5000
+4,23,Cargo Ship,15000
+5,14,Van,1000
+6,14,Truck-Large,1000
+7,22,Truck-Small,15000
+8,7,Cargo Ship,100000
+9,4,Truck-Large,1000
+10,1,Truck-Large,40000
+11,22,Cargo Ship,100000
+12,6,Truck-Small,100000
+13,22,Truck-Small,5000
+14,13,Truck-Small,15000
+15,15,Cargo Plane,5000
+16,4,Van,1000
+17,17,Cargo Ship,40000
+18,21,Truck-Large,5000
+19,19,Van,100000
+20,20,Van,5000
+21,25,Truck-Small,1000
+22,7,Truck-Small,100000
+23,11,Truck-Small,40000
+24,2,Truck-Small,15000
+25,12,Truck-Small,5000
+26,18,Van,5000
+27,9,Truck-Large,1000
+28,21,Truck-Small,100000
+29,5,Cargo Ship,1000
+30,20,Truck-Large,15000
+31,7,Cargo Ship,100000
+32,8,Truck-Small,1000
+33,17,Truck-Small,100000
+34,14,Cargo Ship,40000
+35,2,Truck-Small,40000
+36,16,Truck-Large,1000
+37,18,Truck-Large,100000
+38,14,Cargo Ship,100000
+39,24,Truck-Small,15000
+40,4,Truck-Small,40000
+41,7,Truck-Large,1000
+42,21,Cargo Plane,40000
+43,7,Truck-Small,100000
+44,8,Truck-Small,5000
+45,23,Van,100000
+46,7,Truck-Small,100000
+47,25,Truck-Large,15000
+48,16,Van,100000
+49,19,Truck-Large,5000
+50,11,Van,15000
+51,6,Truck-Small,5000
+52,15,Van,5000
+53,13,Truck-Large,5000
+54,22,Truck-Large,100000
+55,22,Van,100000
+56,5,Truck-Large,100000
+57,16,Truck-Small,1000
+58,3,Truck-Large,15000
+59,6,Truck-Small,100000
+60,2,Van,15000
+61,1,Cargo Ship,100000
+62,10,Truck-Small,100000
+63,10,Truck-Large,40000
+64,3,Truck-Small,15000
+65,20,Truck-Small,100000
+66,12,Truck-Small,15000
+67,1,Truck-Large,15000
+68,20,Cargo Ship,100000
+69,10,Truck-Large,40000
+70,1,Cargo Plane,1000
+71,20,Truck-Large,1000
+72,24,Van,15000
+73,19,Truck-Small,5000
+74,16,Truck-Small,100000
+75,1,Truck-Large,40000
+76,19,Truck-Large,100000
+77,17,Truck-Large,15000
+78,3,Cargo Ship,1000
+79,1,Truck-Large,100000
+80,14,Cargo Ship,40000
+81,21,Truck-Small,5000
+82,3,Cargo Ship,5000
+83,1,Truck-Small,1000
+84,8,Truck-Large,5000
+85,2,Van,40000
+86,25,Cargo Ship,40000
+87,12,Truck-Small,1000
+88,5,Truck-Small,100000
+89,2,Cargo Ship,5000
+90,20,Truck-Large,15000
+91,19,Van,40000
+92,15,Truck-Small,1000
+93,19,Truck-Small,5000
+94,14,Van,5000
+95,1,Truck-Small,15000
+96,3,Truck-Small,100000
+97,12,Truck-Small,5000
+98,1,Truck-Large,1000
+99,7,Truck-Small,40000
+100,22,Truck-Small,1000
+101,16,Cargo Ship,100000
+102,4,Truck-Small,1000
+103,3,Truck-Small,1000
+104,19,Truck-Large,5000
+105,23,Truck-Small,40000
+106,15,Van,5000
+107,16,Van,100000
+108,11,Cargo Plane,100000
+109,25,Van,1000
+110,23,Van,40000
+111,4,Truck-Small,5000
+112,23,Truck-Small,15000
+113,2,Truck-Large,40000
+114,5,Van,1000
+115,6,Truck-Small,40000
+116,1,Cargo Ship,15000
+117,25,Truck-Large,100000
+118,15,Truck-Small,1000
+119,17,Van,100000
+120,16,Truck-Small,1000
+121,1,Truck-Small,100000
+122,14,Truck-Small,5000
+123,23,Truck-Large,5000
+124,6,Van,100000
+125,15,Truck-Small,100000
+126,11,Truck-Small,100000
+127,5,Truck-Large,1000
+128,9,Truck-Large,5000
+129,10,Truck-Large,15000
+130,25,Truck-Large,5000
+131,19,Truck-Large,5000
+132,4,Cargo Ship,100000
+133,15,Cargo Ship,1000
+134,23,Truck-Large,40000
+135,5,Truck-Small,100000
+136,9,Truck-Small,1000
+137,2,Truck-Large,5000
+138,12,Van,100000
+139,7,Truck-Large,40000
+140,10,Cargo Ship,100000
+141,17,Truck-Small,1000
+142,8,Truck-Small,5000
+143,6,Truck-Large,100000
+144,9,Truck-Small,1000
+145,7,Truck-Large,100000
+146,20,Van,40000
+147,20,Truck-Small,100000
+148,6,Truck-Large,1000
+149,25,Cargo Ship,40000
+150,16,Truck-Small,100000
+151,3,Van,1000
+152,5,Truck-Large,100000
+153,21,Truck-Large,15000
+154,18,Truck-Small,1000
+155,14,Truck-Small,5000
+156,12,Van,40000
+157,13,Truck-Large,1000
+158,4,Truck-Small,1000
+159,6,Truck-Large,5000
+160,19,Van,40000
+161,25,Truck-Large,100000
+162,10,Truck-Large,100000
+163,6,Truck-Small,40000
+164,18,Truck-Large,5000
+165,25,Truck-Small,15000
+166,8,Truck-Small,100000
+167,18,Truck-Large,5000
+168,13,Truck-Small,5000
+169,22,Truck-Large,15000
+170,14,Van,40000
+171,9,Van,100000
+172,1,Cargo Ship,15000
+173,12,Van,1000
+174,18,Truck-Small,100000
+175,21,Truck-Small,5000
+176,10,Truck-Large,100000
+177,23,Van,100000
+178,21,Truck-Small,40000
+179,9,Van,15000
+180,20,Van,15000
+181,11,Truck-Large,40000
+182,15,Truck-Small,40000
+183,2,Truck-Large,15000
+184,23,Truck-Small,5000
+185,19,Truck-Small,1000
+186,18,Truck-Large,15000
+187,19,Truck-Small,1000
+188,2,Truck-Small,40000
+189,19,Truck-Large,40000
+190,5,Truck-Small,1000
+191,3,Van,15000
+192,1,Cargo Ship,15000
+193,1,Truck-Small,1000
+194,25,Van,100000
+195,18,Cargo Ship,100000
+196,12,Truck-Small,1000
+197,5,Truck-Large,40000
+198,16,Truck-Large,5000
+199,14,Truck-Small,100000
+200,16,Cargo Plane,5000
+201,11,Van,15000
+202,2,Truck-Small,5000
+203,12,Truck-Large,40000
+204,4,Truck-Small,5000
+205,18,Truck-Large,40000
+206,20,Van,15000
+207,23,Truck-Large,1000
+208,7,Truck-Small,15000
+209,15,Truck-Large,5000
+210,8,Truck-Small,40000
+211,19,Truck-Small,1000
+212,23,Truck-Small,1000
+213,25,Truck-Small,15000
+214,24,Cargo Plane,5000
+215,11,Truck-Large,15000
+216,17,Truck-Small,15000
+217,18,Van,5000
+218,22,Truck-Small,100000
+219,15,Truck-Large,15000
+220,2,Van,15000
+221,2,Truck-Large,5000
+222,8,Truck-Small,15000
+223,5,Cargo Ship,100000
+224,8,Truck-Large,1000
+225,12,Cargo Ship,100000
+226,12,Truck-Small,1000
+227,10,Truck-Large,100000
+228,22,Truck-Large,15000
+229,2,Truck-Small,100000
+230,10,Truck-Large,1000
+231,21,Van,40000
+232,23,Truck-Large,1000
+233,6,Truck-Large,5000
+234,16,Van,1000
+235,8,Cargo Plane,100000
+236,24,Truck-Small,5000
+237,14,Cargo Ship,40000
+238,9,Truck-Large,15000
+239,1,Truck-Small,15000
+240,19,Truck-Large,15000
+241,2,Truck-Large,40000
+242,21,Cargo Ship,40000
+243,18,Van,40000
+244,16,Cargo Plane,15000
+245,10,Truck-Small,15000
+246,1,Truck-Small,5000
+247,15,Van,40000
+248,6,Cargo Ship,40000
+249,12,Van,40000
+250,9,Truck-Small,15000

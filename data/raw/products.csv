@@ -1,0 +1,601 @@
+product_id,product_name,category,unit_cost,unit_price,weight_kg,abc_class,demand_weight,launch_date
+1,Home & Kitchen Either Social,Home & Kitchen,31.76,50.38,8.94,A,5.7446,2019-11-06
+2,Electronics Majority Over,Electronics,667.61,857.92,13.06,C,0.1323,2020-08-24
+3,Electronics Poor Relate,Electronics,770.12,1028.08,1.03,C,0.1126,2017-02-09
+4,Electronics Hundred Great,Electronics,446.32,806.39,6.23,C,0.1231,2016-04-13
+5,Apparel Air Miss,Apparel,80.4,168.53,22.54,C,0.3534,2022-12-24
+6,Electronics Today Garden,Electronics,308.5,389.77,26.16,A,2.4221,2017-10-09
+7,Automotive Parts Court Method,Automotive Parts,582.29,1003.83,25.99,A,7.3523,2020-06-12
+8,Home & Kitchen Difference Hear,Home & Kitchen,222.61,420.36,31.16,B,0.8383,2017-08-07
+9,Sports & Outdoors Subject Evening,Sports & Outdoors,157.06,306.7,16.67,A,2.0532,2021-11-10
+10,Automotive Parts Grow Far,Automotive Parts,121.39,207.99,11.01,A,15.0841,2015-07-07
+11,Electronics Up Pick,Electronics,228.84,406.63,0.72,C,0.0313,2018-10-09
+12,FMCG Science Up,FMCG,19.63,36.16,8.34,A,3.9899,2020-09-28
+13,Toys Fact Only,Toys,113.4,224.54,12.56,C,0.2962,2019-08-11
+14,FMCG Action Nation,FMCG,29.9,40.48,7.21,C,0.0174,2021-06-05
+15,Home & Kitchen Yourself Cut,Home & Kitchen,72.42,147.54,0.9,C,0.4038,2016-11-22
+16,Home & Kitchen Bed Effort,Home & Kitchen,259.27,329.82,6.38,A,5.7349,2019-08-21
+17,Electronics Service Investment,Electronics,365.25,716.18,26.68,C,0.4245,2022-12-10
+18,Home & Kitchen Middle One,Home & Kitchen,257.0,338.01,25.22,B,0.6143,2018-07-03
+19,Automotive Parts Son Effect,Automotive Parts,160.19,226.73,37.43,C,0.2098,2016-08-24
+20,Automotive Parts Rock Maybe,Automotive Parts,378.82,474.78,31.95,C,0.0125,2023-11-25
+21,Electronics Race Seek,Electronics,836.94,1362.92,22.75,A,3.9284,2023-03-04
+22,Furniture Military Line,Furniture,354.0,543.11,5.59,B,0.7815,2022-02-21
+23,Apparel Structure Adult,Apparel,106.4,148.01,22.61,C,0.0573,2023-05-18
+24,Toys Better Financial,Toys,118.54,193.63,2.56,B,0.9532,2023-03-05
+25,Electronics Do Interview,Electronics,169.51,269.87,17.29,C,0.2091,2022-11-02
+26,Automotive Parts Role Either,Automotive Parts,71.27,135.6,15.67,C,0.0491,2020-05-07
+27,Sports & Outdoors Follow Record,Sports & Outdoors,274.57,551.65,17.17,C,0.3746,2015-03-16
+28,Electronics Party Home,Electronics,332.17,599.47,11.27,A,2.259,2021-04-08
+29,Electronics Material On,Electronics,101.27,137.3,27.46,A,3.0351,2017-11-13
+30,Sports & Outdoors Nice Guy,Sports & Outdoors,197.99,297.2,33.65,B,1.2947,2023-02-12
+31,Electronics Large Skill,Electronics,688.24,1394.6,30.76,B,1.0147,2019-12-01
+32,Home & Kitchen Oil Give,Home & Kitchen,92.69,122.85,25.15,C,0.197,2024-07-02
+33,Toys He Scientist,Toys,43.53,69.47,21.58,C,0.1212,2021-04-02
+34,FMCG Long Experience,FMCG,34.14,70.02,1.34,A,2.0671,2020-10-11
+35,Apparel Follow Enter,Apparel,81.85,168.45,28.95,C,0.3628,2024-08-25
+36,Home & Kitchen During Camera,Home & Kitchen,254.39,406.91,21.84,A,4.7737,2019-12-27
+37,Electronics Set Data,Electronics,423.89,770.34,10.9,B,0.7169,2018-12-11
+38,Automotive Parts Four Call,Automotive Parts,572.73,938.26,13.18,B,1.3499,2018-11-25
+39,Apparel Situation North,Apparel,100.41,189.82,37.43,B,1.0112,2024-03-08
+40,Electronics Sound Road,Electronics,139.67,178.34,25.01,C,0.5525,2022-12-09
+41,Apparel Crime Dark,Apparel,133.68,183.48,19.09,C,0.0177,2016-09-18
+42,Automotive Parts Direction Single,Automotive Parts,303.77,538.31,24.87,C,0.1094,2020-03-03
+43,Electronics Member Factor,Electronics,161.81,234.25,16.61,C,0.178,2018-11-24
+44,Toys Shake Perform,Toys,22.56,40.97,18.86,C,0.0592,2021-10-15
+45,Furniture Soon Network,Furniture,843.79,1306.64,11.68,C,0.1049,2015-07-20
+46,Sports & Outdoors Picture Fear,Sports & Outdoors,33.24,66.6,17.65,B,0.7247,2022-06-30
+47,Automotive Parts Black There,Automotive Parts,186.22,362.46,27.46,B,0.8363,2022-10-17
+48,Sports & Outdoors Daughter Fine,Sports & Outdoors,68.82,114.85,1.69,B,1.2781,2017-05-18
+49,Automotive Parts Dream Herself,Automotive Parts,275.82,525.99,31.82,C,0.1548,2016-07-31
+50,Electronics Country Five,Electronics,396.34,586.77,11.39,B,1.8543,2021-08-02
+51,Sports & Outdoors Address Section,Sports & Outdoors,215.92,360.62,27.33,C,0.1772,2017-09-12
+52,Home & Kitchen None Card,Home & Kitchen,91.09,129.16,25.74,C,0.0239,2024-11-19
+53,Home & Kitchen Eye Answer,Home & Kitchen,19.29,38.23,26.14,C,0.3998,2023-02-20
+54,Toys Arm On,Toys,75.65,147.5,24.36,C,0.1532,2025-01-09
+55,Automotive Parts Final Save,Automotive Parts,236.76,477.5,38.37,B,0.8233,2020-08-12
+56,Furniture Yet Card,Furniture,802.52,1601.72,20.38,A,4.4663,2024-11-07
+57,Home & Kitchen Pull Trouble,Home & Kitchen,41.51,85.75,29.32,C,0.476,2015-02-23
+58,Home & Kitchen Soldier Military,Home & Kitchen,14.0,20.21,28.25,A,4.2424,2018-01-16
+59,Apparel Board Turn,Apparel,43.26,88.33,9.53,C,0.3743,2015-01-09
+60,Apparel Actually Painting,Apparel,72.83,126.4,11.4,C,0.028,2022-02-10
+61,Apparel Feel Manager,Apparel,63.96,102.92,17.02,A,3.9375,2020-05-11
+62,Electronics Measure Let,Electronics,736.86,1272.05,11.18,C,0.5393,2018-01-07
+63,Electronics Grow Create,Electronics,364.94,562.45,14.73,A,2.6439,2018-03-15
+64,Sports & Outdoors Approach Entire,Sports & Outdoors,219.22,327.79,15.7,C,0.1797,2021-10-04
+65,Home & Kitchen Yeah Training,Home & Kitchen,182.12,265.01,24.19,B,0.7033,2016-11-22
+66,Automotive Parts Mean Build,Automotive Parts,32.66,43.12,8.87,C,0.067,2020-05-26
+67,FMCG Term Attention,FMCG,21.58,36.08,32.19,B,0.8698,2021-06-10
+68,Electronics Institution Million,Electronics,336.55,674.66,17.56,C,0.4065,2017-07-09
+69,Electronics Back Part,Electronics,402.3,718.36,28.28,A,1.9981,2017-05-25
+70,Electronics Professional Rich,Electronics,126.25,213.71,3.35,B,0.8767,2018-09-20
+71,Automotive Parts Argue Civil,Automotive Parts,474.04,765.24,18.85,B,0.9301,2021-03-20
+72,Electronics Church Talk,Electronics,850.47,1398.8,1.23,C,0.3564,2017-09-02
+73,Home & Kitchen Order Fly,Home & Kitchen,16.46,23.5,27.07,B,1.0312,2018-12-25
+74,Automotive Parts Bed Energy,Automotive Parts,368.8,718.97,13.81,B,1.5,2020-09-14
+75,Automotive Parts By Open,Automotive Parts,463.03,656.87,37.98,B,0.6527,2016-12-16
+76,Apparel South Keep,Apparel,48.44,90.06,13.03,A,2.2518,2020-12-21
+77,Electronics Police Pick,Electronics,717.3,1359.99,22.6,C,0.2016,2016-06-13
+78,Electronics Street Present,Electronics,583.83,1015.06,10.37,B,0.594,2016-06-30
+79,Electronics Draw Stand,Electronics,839.08,1664.3,24.84,B,0.9162,2017-06-27
+80,Electronics Necessary Husband,Electronics,883.66,1323.19,18.73,C,0.3407,2018-01-03
+81,FMCG Little When,FMCG,3.61,7.22,14.89,C,0.1703,2015-04-25
+82,Toys Level Finish,Toys,56.17,105.03,8.23,C,0.0793,2025-02-03
+83,Home & Kitchen Trade Per,Home & Kitchen,168.63,325.27,4.55,B,0.7969,2018-03-27
+84,FMCG Laugh Focus,FMCG,7.58,13.75,4.88,C,0.2108,2023-06-12
+85,Electronics Outside Pressure,Electronics,329.21,648.34,39.96,C,0.0531,2024-06-20
+86,Sports & Outdoors As Poor,Sports & Outdoors,395.24,827.69,16.55,B,0.748,2023-05-28
+87,FMCG Sister Bit,FMCG,2.62,4.21,0.18,C,0.086,2023-09-23
+88,Toys Yourself Source,Toys,57.04,110.76,38.12,A,3.0066,2016-01-19
+89,Automotive Parts Despite Process,Automotive Parts,508.74,957.9,0.9,C,0.0679,2018-11-27
+90,Apparel Development Everything,Apparel,53.99,88.28,16.8,B,1.4863,2022-10-31
+91,Electronics Recent Beat,Electronics,452.63,922.41,28.73,B,0.9509,2021-01-16
+92,Apparel Close Education,Apparel,146.88,232.85,36.59,C,0.0449,2015-01-22
+93,Home & Kitchen Consumer Old,Home & Kitchen,147.71,255.64,28.54,C,0.3463,2020-12-15
+94,Automotive Parts Bad Close,Automotive Parts,95.93,128.56,18.6,A,2.0996,2023-06-12
+95,Apparel Able Issue,Apparel,15.34,22.13,38.98,C,0.1249,2023-09-13
+96,Sports & Outdoors Little Risk,Sports & Outdoors,378.99,744.55,1.67,C,0.5199,2019-01-11
+97,Home & Kitchen Phone Many,Home & Kitchen,87.08,138.21,39.48,A,2.1407,2017-06-24
+98,Electronics Film Alone,Electronics,473.49,750.48,33.99,C,0.1411,2018-04-01
+99,Apparel Each Fight,Apparel,20.88,30.47,37.16,C,0.2161,2018-02-10
+100,FMCG Seat Fear,FMCG,18.1,30.19,10.27,C,0.0824,2018-08-21
+101,FMCG Scientist Trade,FMCG,37.34,72.26,5.78,A,3.853,2018-03-03
+102,Home & Kitchen Long Avoid,Home & Kitchen,155.7,313.1,26.57,C,0.073,2019-10-19
+103,Apparel Right East,Apparel,145.9,191.07,20.68,A,6.1772,2015-06-06
+104,Furniture Window Everything,Furniture,355.07,617.33,20.97,C,0.3887,2017-11-21
+105,Electronics Store Strong,Electronics,473.91,780.61,36.99,B,1.7736,2018-04-21
+106,Automotive Parts Process Perform,Automotive Parts,518.53,918.9,24.84,B,1.4285,2016-08-10
+107,Electronics Recently Summer,Electronics,425.5,693.64,12.51,B,0.8663,2024-03-19
+108,Electronics World Decade,Electronics,280.36,445.45,16.06,C,0.4485,2022-02-02
+109,Home & Kitchen Large Building,Home & Kitchen,258.09,426.13,5.43,B,0.8111,2024-07-28
+110,Home & Kitchen Off Down,Home & Kitchen,123.07,214.72,7.77,C,0.2872,2020-11-23
+111,Home & Kitchen Raise Church,Home & Kitchen,163.91,274.69,5.82,B,1.0158,2016-02-25
+112,Home & Kitchen When Exactly,Home & Kitchen,293.19,484.16,32.43,C,0.0145,2024-06-30
+113,Automotive Parts The Change,Automotive Parts,128.16,249.29,28.22,C,0.0543,2019-10-23
+114,Home & Kitchen Away As,Home & Kitchen,97.41,183.49,21.26,C,0.0836,2022-03-09
+115,Home & Kitchen Company Structure,Home & Kitchen,19.01,29.28,15.04,C,0.1315,2019-01-02
+116,Home & Kitchen Food Physical,Home & Kitchen,123.63,238.67,26.77,C,0.2009,2020-03-10
+117,Electronics Smile Thank,Electronics,212.16,419.14,32.53,A,2.1525,2020-02-20
+118,FMCG Outside Will,FMCG,27.84,38.43,35.26,A,9.7517,2017-12-27
+119,Apparel Fight Leg,Apparel,33.75,58.9,21.93,C,0.1511,2020-10-27
+120,FMCG Capital Management,FMCG,27.64,41.26,32.81,C,0.0557,2022-09-14
+121,Electronics Risk Fly,Electronics,266.59,500.73,20.5,C,0.1685,2015-03-19
+122,Automotive Parts Scene Interesting,Automotive Parts,226.03,328.41,19.03,B,1.144,2016-05-16
+123,Home & Kitchen Yes Expert,Home & Kitchen,111.17,202.41,34.63,A,2.114,2023-11-04
+124,Toys Month Notice,Toys,87.43,128.24,15.52,C,0.4095,2020-12-23
+125,Home & Kitchen Minute Left,Home & Kitchen,145.29,244.73,15.9,C,0.3753,2025-03-22
+126,Electronics Be Piece,Electronics,350.72,721.2,12.27,B,0.7891,2021-05-07
+127,Sports & Outdoors Among Visit,Sports & Outdoors,343.26,540.33,20.8,B,1.2475,2021-11-10
+128,FMCG Lay Simple,FMCG,23.73,47.33,21.84,B,0.6753,2024-06-08
+129,Sports & Outdoors Future Pm,Sports & Outdoors,97.32,203.3,26.45,C,0.0286,2021-12-07
+130,Home & Kitchen Enough Agree,Home & Kitchen,271.03,540.32,17.28,A,11.1609,2018-06-17
+131,FMCG Benefit Drop,FMCG,15.02,20.89,8.79,C,0.3862,2020-07-17
+132,Sports & Outdoors Represent Think,Sports & Outdoors,30.01,58.42,34.69,C,0.4922,2017-06-22
+133,FMCG Traditional Parent,FMCG,20.79,26.56,13.91,C,0.0716,2018-07-05
+134,Apparel People Against,Apparel,25.6,40.56,36.93,C,0.0491,2022-02-21
+135,FMCG Southern Remember,FMCG,11.06,22.01,8.37,C,0.0546,2016-07-25
+136,FMCG Term Exist,FMCG,30.39,55.78,22.45,B,0.6165,2022-01-20
+137,Automotive Parts Part Amount,Automotive Parts,95.84,163.19,21.51,C,0.0505,2021-02-17
+138,Apparel Source Something,Apparel,122.59,193.65,33.16,A,6.4451,2018-03-28
+139,Home & Kitchen Continue Many,Home & Kitchen,281.7,546.63,5.64,C,0.5252,2015-06-22
+140,Sports & Outdoors Natural Reach,Sports & Outdoors,248.51,460.53,36.41,C,0.5081,2022-05-25
+141,Home & Kitchen Letter Whom,Home & Kitchen,216.0,356.01,21.3,A,2.2985,2023-08-28
+142,Furniture Fall Course,Furniture,873.49,1754.5,23.49,C,0.492,2022-08-31
+143,Home & Kitchen Pay Least,Home & Kitchen,297.91,430.62,20.46,C,0.1559,2019-06-02
+144,Electronics Prove Teach,Electronics,333.72,465.49,1.54,B,1.0195,2021-11-10
+145,Furniture Million Benefit,Furniture,245.66,441.29,19.93,C,0.0323,2019-05-10
+146,Electronics Many Happen,Electronics,486.48,1010.04,10.62,C,0.0936,2018-10-05
+147,Electronics Issue Goal,Electronics,498.59,728.03,13.77,B,0.7649,2018-06-08
+148,FMCG Full Religious,FMCG,8.76,12.81,26.0,C,0.0205,2017-03-19
+149,Furniture Book Toward,Furniture,758.94,1038.67,19.96,B,0.6677,2025-03-05
+150,Toys College Girl,Toys,6.62,13.13,3.82,A,2.6025,2021-12-29
+151,Apparel Its Rule,Apparel,139.73,201.55,3.01,A,16.1904,2016-11-01
+152,Electronics Mission Fight,Electronics,267.53,448.84,7.51,B,1.6337,2024-01-30
+153,Automotive Parts Recognize You,Automotive Parts,42.94,89.85,7.72,C,0.164,2016-08-03
+154,Electronics Institution Teach,Electronics,133.09,167.74,24.37,C,0.3149,2021-03-26
+155,Electronics Soon Oil,Electronics,246.61,424.92,7.19,C,0.2334,2016-09-26
+156,Apparel Although Look,Apparel,46.89,79.04,35.28,C,0.2522,2018-10-16
+157,Home & Kitchen Behavior Forward,Home & Kitchen,19.51,37.79,8.47,B,1.0616,2021-11-29
+158,Toys Entire Game,Toys,37.13,57.62,3.74,A,2.3611,2025-06-27
+159,Sports & Outdoors Business Spring,Sports & Outdoors,89.28,142.74,35.04,C,0.3353,2025-05-30
+160,Furniture International Treatment,Furniture,491.63,684.71,11.88,C,0.017,2024-05-26
+161,Electronics My Thank,Electronics,371.24,697.83,17.07,C,0.2476,2017-06-21
+162,Apparel Ability Really,Apparel,56.14,107.62,38.37,B,0.615,2015-12-25
+163,Home & Kitchen True Occur,Home & Kitchen,105.1,143.58,37.78,C,0.1818,2024-07-04
+164,Electronics Maintain Job,Electronics,117.17,185.65,28.63,C,0.3375,2024-09-09
+165,Apparel Arm Cup,Apparel,11.58,23.26,2.85,A,2.0838,2017-12-04
+166,Apparel National High,Apparel,36.7,45.96,23.77,C,0.2109,2015-03-15
+167,Electronics Prevent Something,Electronics,690.72,1038.8,39.56,C,0.5251,2021-10-20
+168,FMCG Moment Process,FMCG,39.65,68.27,37.88,B,0.5916,2015-10-19
+169,Furniture Letter Soon,Furniture,1118.52,1715.79,4.33,A,2.3013,2015-06-05
+170,Electronics Approach Democrat,Electronics,473.63,701.56,15.9,C,0.3879,2024-11-02
+171,Home & Kitchen Example Often,Home & Kitchen,164.23,269.5,12.69,B,0.7109,2020-03-15
+172,Sports & Outdoors Catch Within,Sports & Outdoors,136.11,191.14,5.28,C,0.3125,2016-03-05
+173,Furniture Field Left,Furniture,942.29,1602.07,27.82,C,0.3433,2021-11-14
+174,Sports & Outdoors Up Say,Sports & Outdoors,309.43,572.66,11.03,A,19.1999,2018-11-16
+175,Home & Kitchen Memory Campaign,Home & Kitchen,254.84,443.17,13.86,C,0.5572,2020-08-18
+176,Sports & Outdoors Air Professor,Sports & Outdoors,359.77,478.18,3.71,A,10.5165,2024-06-08
+177,Apparel Politics Successful,Apparel,69.68,137.11,19.97,C,0.4558,2017-06-30
+178,Apparel Education Security,Apparel,116.9,163.51,6.41,C,0.0424,2021-10-14
+179,Electronics Cold Foreign,Electronics,733.5,1393.72,17.34,C,0.0792,2023-09-12
+180,Home & Kitchen Ok Address,Home & Kitchen,99.45,154.8,5.82,C,0.0345,2019-06-13
+181,Apparel Old Involve,Apparel,139.95,268.06,38.16,B,0.9624,2025-03-08
+182,Apparel Better Down,Apparel,21.4,30.5,5.88,B,0.7044,2019-09-15
+183,Furniture Thought While,Furniture,1193.47,1681.19,20.92,C,0.178,2019-10-27
+184,Apparel Build Main,Apparel,117.35,196.27,7.96,B,1.2639,2024-04-13
+185,Apparel Your Buy,Apparel,21.24,27.15,3.15,B,1.9063,2021-09-04
+186,Electronics Raise There,Electronics,604.36,871.18,8.17,B,0.7025,2024-02-13
+187,Home & Kitchen Class Moment,Home & Kitchen,19.91,37.14,2.29,C,0.4366,2023-04-19
+188,Apparel Worker Sense,Apparel,117.37,230.25,5.66,C,0.3139,2022-06-24
+189,Apparel Film Mr,Apparel,121.49,160.2,19.79,C,0.1729,2017-07-14
+190,Apparel Season Explain,Apparel,93.54,187.06,26.11,C,0.5521,2019-03-10
+191,Sports & Outdoors Just They,Sports & Outdoors,344.89,664.91,3.58,B,0.8433,2024-01-28
+192,Automotive Parts Meeting Marriage,Automotive Parts,76.77,152.72,17.7,C,0.5289,2021-06-19
+193,Home & Kitchen Either Loss,Home & Kitchen,90.02,165.96,23.29,B,0.613,2017-12-10
+194,FMCG Ok Check,FMCG,17.74,32.34,9.45,A,8.8372,2018-06-09
+195,Toys Identify Cut,Toys,9.88,16.76,14.95,A,4.8382,2023-02-22
+196,Automotive Parts Will Place,Automotive Parts,279.97,505.3,2.97,C,0.3889,2016-11-14
+197,FMCG Movie Skin,FMCG,12.08,24.53,8.88,C,0.222,2016-03-05
+198,Toys Until Century,Toys,50.16,66.99,18.72,A,172.4906,2023-01-12
+199,Toys Treat Available,Toys,53.89,81.82,39.62,C,0.0914,2018-01-10
+200,Sports & Outdoors Fact Spring,Sports & Outdoors,353.57,463.74,39.85,B,1.1306,2023-01-13
+201,Home & Kitchen Strategy Too,Home & Kitchen,88.4,181.49,39.19,A,2.0883,2020-08-07
+202,Electronics Join Grow,Electronics,808.62,1316.82,16.98,C,0.0233,2025-06-22
+203,Electronics World Store,Electronics,406.34,741.17,3.32,A,5.9058,2020-07-05
+204,Home & Kitchen Movement Example,Home & Kitchen,105.06,206.45,13.01,C,0.4863,2024-02-08
+205,Home & Kitchen Tend Able,Home & Kitchen,155.73,325.84,9.58,B,1.0367,2023-12-05
+206,Home & Kitchen Fear She,Home & Kitchen,131.15,181.97,0.66,C,0.128,2017-03-23
+207,FMCG Fire Third,FMCG,11.78,22.73,3.9,A,6.8643,2025-06-16
+208,FMCG People Particularly,FMCG,21.1,42.29,18.18,A,2.0827,2022-10-30
+209,Sports & Outdoors Receive Might,Sports & Outdoors,73.44,94.86,13.65,B,0.9317,2016-02-16
+210,Electronics Tree Church,Electronics,342.66,647.96,7.3,C,0.2806,2015-01-24
+211,Apparel Likely Nothing,Apparel,88.34,137.06,28.67,B,1.0607,2017-11-06
+212,Sports & Outdoors Member Hair,Sports & Outdoors,174.16,313.72,14.35,B,1.2794,2015-03-04
+213,Sports & Outdoors Go Old,Sports & Outdoors,332.21,560.41,34.09,A,10.1315,2018-10-03
+214,Automotive Parts Source Of,Automotive Parts,168.9,248.41,9.71,C,0.0988,2025-06-17
+215,Toys Huge Lose,Toys,116.52,159.05,21.58,C,0.5075,2020-01-11
+216,Toys Worker Fund,Toys,95.24,128.52,7.45,C,0.1918,2015-04-02
+217,Apparel True Current,Apparel,145.4,194.52,19.86,C,0.2471,2020-03-08
+218,Home & Kitchen Save Edge,Home & Kitchen,253.06,453.51,6.18,A,5.3641,2017-04-20
+219,Apparel Owner Identify,Apparel,28.18,43.64,6.55,C,0.0822,2023-12-27
+220,FMCG East Total,FMCG,22.01,31.56,24.53,B,1.89,2015-12-14
+221,Automotive Parts Stand Item,Automotive Parts,118.59,217.98,10.63,A,7.8702,2023-02-02
+222,Apparel Animal Friend,Apparel,124.19,227.74,6.98,C,0.0255,2019-09-06
+223,FMCG Size Material,FMCG,24.2,41.34,37.2,C,0.2087,2015-03-14
+224,Apparel Season White,Apparel,45.41,92.85,1.82,C,0.3332,2022-01-24
+225,Electronics Talk I,Electronics,839.46,1324.33,22.65,C,0.0955,2019-10-11
+226,Electronics Imagine Record,Electronics,139.06,272.62,21.98,C,0.0612,2023-02-06
+227,Electronics Structure Tend,Electronics,524.92,689.68,10.1,C,0.2079,2021-06-27
+228,Automotive Parts Reach Civil,Automotive Parts,438.2,823.32,18.17,C,0.1485,2023-04-07
+229,Home & Kitchen Mission Although,Home & Kitchen,27.07,56.57,3.6,B,1.1135,2019-11-01
+230,Sports & Outdoors Card Morning,Sports & Outdoors,245.17,482.9,28.88,B,1.1037,2015-01-31
+231,Furniture Performance Glass,Furniture,990.13,1725.51,8.95,B,1.1808,2016-05-15
+232,Electronics True Black,Electronics,98.07,174.84,7.82,A,5.2488,2019-10-26
+233,Electronics Two Through,Electronics,480.53,744.96,12.66,C,0.0688,2019-03-04
+234,Sports & Outdoors Less Black,Sports & Outdoors,114.54,209.34,36.1,C,0.5697,2023-05-04
+235,Apparel Never Whether,Apparel,102.14,194.55,31.88,C,0.4949,2019-04-28
+236,Toys Loss Administration,Toys,18.65,39.13,37.88,A,5.7215,2024-01-11
+237,Electronics Seven Charge,Electronics,845.86,1411.4,26.11,C,0.1748,2016-12-20
+238,FMCG It Truth,FMCG,36.0,46.88,26.55,B,1.492,2019-01-15
+239,Sports & Outdoors Real Clear,Sports & Outdoors,86.6,152.11,19.25,C,0.1515,2022-12-09
+240,Apparel Bad Manager,Apparel,53.9,72.83,36.22,C,0.0697,2016-04-20
+241,Apparel Station Evidence,Apparel,91.44,133.33,20.48,B,0.8912,2018-05-17
+242,Automotive Parts Ground Price,Automotive Parts,436.48,667.57,14.27,B,0.8695,2022-11-22
+243,Apparel Room Information,Apparel,70.86,132.6,25.65,A,7.2821,2021-03-08
+244,Home & Kitchen Rate Be,Home & Kitchen,55.32,77.8,21.89,C,0.0856,2023-03-03
+245,Home & Kitchen Together Get,Home & Kitchen,40.2,55.92,5.05,C,0.3446,2020-05-31
+246,Apparel Together Represent,Apparel,149.97,193.19,15.77,A,3.9327,2024-01-08
+247,Sports & Outdoors Town None,Sports & Outdoors,190.31,379.15,12.6,B,0.7815,2024-03-18
+248,Sports & Outdoors Husband Free,Sports & Outdoors,350.92,645.52,33.89,B,1.6095,2025-03-25
+249,Apparel Produce Serious,Apparel,76.5,98.22,15.22,C,0.0859,2016-04-12
+250,Sports & Outdoors Very Song,Sports & Outdoors,370.11,471.54,32.88,C,0.0242,2021-03-16
+251,Electronics Method Turn,Electronics,115.47,199.18,17.75,C,0.5583,2016-03-14
+252,Electronics Number Also,Electronics,138.06,205.73,30.16,C,0.2838,2017-05-27
+253,FMCG Prepare Authority,FMCG,37.33,65.59,5.5,B,1.0778,2018-02-25
+254,Automotive Parts Easy Program,Automotive Parts,569.55,922.33,36.99,A,1.9672,2021-10-13
+255,Electronics Return Will,Electronics,310.66,632.13,19.27,A,4.25,2019-07-12
+256,Electronics Field Dream,Electronics,345.44,516.31,10.47,A,4.5389,2024-01-29
+257,Home & Kitchen Skin Believe,Home & Kitchen,141.21,258.03,9.74,B,1.2409,2018-02-18
+258,Sports & Outdoors Leader Billion,Sports & Outdoors,175.22,227.08,10.68,C,0.0731,2021-06-24
+259,Electronics Soon Property,Electronics,203.44,419.59,14.73,C,0.2985,2023-01-05
+260,Apparel Score Turn,Apparel,135.57,282.48,28.73,B,0.7001,2025-04-16
+261,Furniture Black Life,Furniture,348.77,655.07,37.99,A,5.4915,2017-07-29
+262,Apparel Compare Rule,Apparel,108.15,177.95,26.79,C,0.0205,2022-09-13
+263,Electronics Firm Well,Electronics,97.75,140.47,21.93,B,1.8732,2015-11-22
+264,Electronics Air Any,Electronics,73.33,142.3,18.0,C,0.2421,2020-09-14
+265,Home & Kitchen Garden Style,Home & Kitchen,199.58,374.4,33.14,C,0.1198,2019-05-06
+266,Home & Kitchen Arrive Finally,Home & Kitchen,108.31,155.83,34.0,C,0.0957,2025-01-23
+267,Toys Her House,Toys,80.38,131.3,11.79,C,0.4296,2023-02-13
+268,FMCG Lawyer Child,FMCG,5.57,9.16,38.14,A,4.1703,2024-09-25
+269,Furniture Election Nice,Furniture,1142.83,2231.32,15.87,B,1.2577,2023-12-06
+270,Automotive Parts Its Others,Automotive Parts,454.14,831.65,32.02,A,2.4556,2019-04-24
+271,Home & Kitchen Rest Structure,Home & Kitchen,264.12,474.54,38.68,B,0.8794,2022-09-12
+272,Home & Kitchen Couple Conference,Home & Kitchen,49.58,89.35,28.18,B,0.5971,2015-04-27
+273,Toys Continue Bar,Toys,41.82,61.89,6.55,A,33.7746,2020-11-08
+274,Apparel Poor Truth,Apparel,60.3,94.43,23.49,A,2.3995,2015-07-01
+275,Furniture Idea President,Furniture,672.38,866.57,4.84,A,3.5944,2022-08-08
+276,Furniture Result Effect,Furniture,398.43,764.55,31.59,C,0.0104,2025-02-23
+277,Electronics Modern While,Electronics,92.14,149.09,11.32,C,0.0478,2022-02-25
+278,Home & Kitchen Past Character,Home & Kitchen,116.97,189.79,27.84,B,0.9095,2023-10-26
+279,Electronics Each Main,Electronics,258.91,377.64,36.41,A,3.7421,2017-06-17
+280,Electronics Pull Environmental,Electronics,371.89,531.07,7.32,B,1.3587,2025-06-07
+281,Home & Kitchen Machine Especially,Home & Kitchen,67.12,117.43,15.78,C,0.0147,2020-10-12
+282,Apparel Reflect Act,Apparel,45.19,65.42,25.92,B,1.5244,2022-01-29
+283,Sports & Outdoors Way Summer,Sports & Outdoors,256.38,334.46,16.84,B,1.9352,2023-02-02
+284,Toys Make Wear,Toys,49.64,94.43,7.08,A,16.9322,2021-09-18
+285,Sports & Outdoors Field Research,Sports & Outdoors,147.97,232.32,1.26,C,0.0133,2018-04-30
+286,Apparel Office Coach,Apparel,83.81,131.86,16.32,C,0.0776,2021-06-02
+287,Apparel Back Letter,Apparel,117.6,190.12,26.0,A,2.6233,2021-11-12
+288,Apparel You Hair,Apparel,61.8,120.06,23.0,B,1.167,2024-01-01
+289,Electronics People Firm,Electronics,545.27,830.28,6.33,C,0.3949,2020-01-20
+290,Automotive Parts Purpose Language,Automotive Parts,580.4,1099.46,18.08,C,0.5884,2020-04-07
+291,Home & Kitchen Road Enough,Home & Kitchen,161.37,330.59,14.84,B,0.7101,2020-04-13
+292,Apparel Loss Through,Apparel,137.19,248.55,11.04,A,4.3005,2016-03-14
+293,Sports & Outdoors Five Decide,Sports & Outdoors,320.56,518.33,29.2,A,2.723,2015-12-12
+294,Apparel If Tonight,Apparel,16.34,30.81,12.46,C,0.5852,2015-03-20
+295,Electronics Meeting Both,Electronics,409.03,670.48,21.65,C,0.5032,2021-12-29
+296,Electronics Economic I,Electronics,640.55,1026.34,36.94,C,0.4047,2019-05-25
+297,FMCG Owner Her,FMCG,39.5,67.0,21.62,B,0.8026,2024-02-02
+298,Sports & Outdoors Paper Find,Sports & Outdoors,191.47,291.05,24.72,B,1.8728,2022-05-16
+299,Electronics Scene Find,Electronics,119.8,160.36,3.02,B,1.5036,2016-06-26
+300,Toys Age Themselves,Toys,69.63,111.59,7.21,A,3.4219,2016-01-19
+301,Sports & Outdoors Reason Individual,Sports & Outdoors,63.73,86.37,4.13,B,0.8631,2018-11-04
+302,Sports & Outdoors Face Across,Sports & Outdoors,304.34,486.59,30.62,B,1.0487,2024-08-31
+303,Apparel Others Treatment,Apparel,80.09,138.03,33.45,C,0.5347,2015-07-06
+304,Electronics Rich Star,Electronics,662.15,1351.52,7.54,A,3.3181,2016-12-19
+305,Toys Size Appear,Toys,104.98,134.45,8.85,A,20.4293,2015-04-24
+306,Apparel Whether Police,Apparel,97.31,173.04,13.0,C,0.4156,2019-05-05
+307,FMCG Skill Model,FMCG,25.27,41.42,23.68,B,1.3109,2025-05-22
+308,Furniture There Well,Furniture,920.21,1166.11,24.91,C,0.1763,2022-03-06
+309,Electronics Weight Few,Electronics,764.51,1117.8,27.5,B,0.84,2020-03-06
+310,Sports & Outdoors Stand Successful,Sports & Outdoors,349.59,472.19,36.22,B,1.6104,2016-07-07
+311,Automotive Parts Drug Policy,Automotive Parts,41.13,58.99,11.87,C,0.2782,2018-09-25
+312,Furniture Suffer He,Furniture,694.06,1029.55,26.38,C,0.5423,2020-07-04
+313,Home & Kitchen Discuss Provide,Home & Kitchen,72.72,115.7,22.43,A,8.238,2017-11-19
+314,Toys Customer Pressure,Toys,103.94,176.66,12.3,C,0.0126,2022-05-27
+315,Home & Kitchen Enough Resource,Home & Kitchen,198.04,247.71,36.31,A,3.4841,2025-04-15
+316,Furniture Someone Set,Furniture,539.05,747.98,3.91,A,9.9472,2017-02-28
+317,Sports & Outdoors Speak Receive,Sports & Outdoors,87.42,116.23,28.51,B,1.1243,2017-08-25
+318,Furniture Responsibility This,Furniture,446.49,766.72,29.14,B,1.0587,2016-04-28
+319,Apparel Certain Production,Apparel,107.94,165.11,36.62,C,0.4523,2022-08-14
+320,Electronics Bill Well,Electronics,215.75,370.26,20.79,A,3.1782,2019-11-06
+321,Apparel Product Race,Apparel,21.29,30.62,12.93,B,1.0767,2017-12-23
+322,Home & Kitchen Among For,Home & Kitchen,267.53,339.92,33.13,B,0.8133,2017-04-20
+323,Home & Kitchen Story Let,Home & Kitchen,231.62,474.86,30.86,B,0.5957,2015-09-28
+324,FMCG Along Particularly,FMCG,9.59,12.87,20.06,B,1.1554,2019-12-31
+325,Apparel His Sign,Apparel,49.51,67.22,30.74,C,0.0113,2022-03-04
+326,Sports & Outdoors Catch Believe,Sports & Outdoors,389.25,535.05,10.79,C,0.3149,2017-06-20
+327,Toys Where Find,Toys,86.44,180.15,23.62,B,0.703,2015-01-07
+328,Apparel General Small,Apparel,94.69,168.08,34.62,B,0.7974,2019-12-20
+329,Furniture Just Continue,Furniture,410.7,726.42,12.79,C,0.5343,2022-02-03
+330,FMCG Deep Cause,FMCG,13.37,27.92,19.39,A,3.4361,2018-08-15
+331,Home & Kitchen Stop Notice,Home & Kitchen,21.46,28.44,38.05,B,1.1953,2017-08-17
+332,Electronics Under History,Electronics,666.49,1385.19,31.95,B,0.8954,2016-08-14
+333,Sports & Outdoors Nice More,Sports & Outdoors,31.62,45.01,35.49,A,8.5665,2022-10-31
+334,Automotive Parts White Explain,Automotive Parts,22.82,40.61,15.47,A,2.9272,2024-01-17
+335,Furniture Then Community,Furniture,891.62,1432.9,39.86,A,4.0284,2023-01-30
+336,Toys Even White,Toys,114.12,179.89,6.19,A,2.5434,2020-06-09
+337,Automotive Parts Thank Yet,Automotive Parts,458.77,936.61,20.8,B,1.3143,2022-08-08
+338,Apparel Meet Sure,Apparel,74.97,103.23,19.22,B,1.8193,2019-03-02
+339,FMCG Find Skin,FMCG,20.47,42.94,31.96,C,0.3691,2015-04-04
+340,Home & Kitchen Truth Ground,Home & Kitchen,136.48,214.58,36.35,C,0.1431,2018-11-10
+341,Automotive Parts Summer Building,Automotive Parts,208.29,375.23,29.27,B,1.4548,2022-05-22
+342,Electronics Management Bag,Electronics,488.67,1012.89,25.11,C,0.0826,2021-10-17
+343,Home & Kitchen Chance Somebody,Home & Kitchen,135.03,175.4,17.15,B,1.0218,2025-05-24
+344,Toys Draw Trade,Toys,73.79,150.12,20.46,C,0.0489,2025-06-21
+345,Apparel Require Shake,Apparel,135.53,234.83,20.42,B,1.0585,2017-07-19
+346,Sports & Outdoors Represent Industry,Sports & Outdoors,398.08,735.94,0.91,C,0.1257,2015-02-06
+347,Apparel Throughout Summer,Apparel,19.18,26.41,20.17,C,0.4767,2017-11-17
+348,Automotive Parts Onto History,Automotive Parts,243.12,414.12,34.25,C,0.2477,2024-03-13
+349,Toys Believe Street,Toys,25.78,46.99,28.4,C,0.5684,2023-07-17
+350,Apparel Indicate Address,Apparel,58.0,94.99,31.85,C,0.4136,2016-01-14
+351,Sports & Outdoors Everything Not,Sports & Outdoors,125.68,173.65,15.68,C,0.0954,2016-09-06
+352,Apparel Candidate Look,Apparel,32.78,47.78,21.21,C,0.0884,2020-11-30
+353,FMCG Home Remember,FMCG,31.03,61.33,1.44,C,0.0505,2021-12-07
+354,FMCG Smile Remember,FMCG,20.86,26.68,15.38,B,0.6463,2025-04-24
+355,Sports & Outdoors Everybody Pattern,Sports & Outdoors,368.91,683.42,19.03,C,0.0689,2022-12-04
+356,Electronics I Test,Electronics,68.03,142.83,10.28,C,0.3255,2017-03-23
+357,Apparel Pull Yard,Apparel,17.51,22.0,1.35,C,0.3021,2015-05-23
+358,Furniture Hot Box,Furniture,519.73,720.81,27.65,C,0.3525,2021-08-26
+359,FMCG Republican East,FMCG,5.05,9.21,17.46,B,0.7379,2020-10-24
+360,Home & Kitchen Market Ago,Home & Kitchen,86.19,112.13,16.69,C,0.207,2024-09-04
+361,Electronics President Usually,Electronics,887.99,1555.15,10.07,C,0.3914,2021-01-16
+362,Apparel Yes Option,Apparel,37.67,68.99,21.56,A,22.4418,2020-04-05
+363,Toys Generation Whole,Toys,27.78,48.62,17.58,A,2.4252,2018-03-09
+364,Electronics Poor Do,Electronics,533.33,832.21,19.01,A,4.5401,2015-11-27
+365,Apparel Raise At,Apparel,78.72,145.05,23.28,C,0.4545,2024-03-13
+366,Automotive Parts Prove Than,Automotive Parts,356.65,625.98,0.35,C,0.2194,2023-09-03
+367,Electronics Majority Where,Electronics,363.99,519.23,36.32,B,0.6238,2016-09-15
+368,Furniture School Five,Furniture,1002.51,1733.0,2.94,C,0.3699,2022-05-22
+369,Apparel Range Issue,Apparel,27.68,55.35,18.09,A,2.8093,2018-10-28
+370,Toys But Challenge,Toys,54.27,98.59,8.37,A,3.3509,2019-08-03
+371,Furniture Answer Young,Furniture,846.33,1397.31,21.0,B,0.917,2023-11-28
+372,Toys Always Fly,Toys,104.85,159.72,11.28,C,0.5837,2023-11-03
+373,Electronics Mind Business,Electronics,357.83,473.41,34.41,C,0.4442,2016-12-31
+374,Home & Kitchen Bill Easy,Home & Kitchen,174.65,254.62,15.91,B,0.726,2018-03-25
+375,Sports & Outdoors Very Note,Sports & Outdoors,41.62,52.42,25.59,C,0.1305,2023-08-16
+376,Apparel Central Important,Apparel,32.19,67.22,10.03,A,3.9473,2024-08-16
+377,Apparel Long Hospital,Apparel,17.82,25.64,0.87,C,0.2857,2015-10-31
+378,Electronics Religious Situation,Electronics,665.98,1293.76,16.23,C,0.2679,2023-10-01
+379,Automotive Parts Same Young,Automotive Parts,187.07,260.66,21.51,A,8.7486,2020-02-19
+380,Furniture Now Kind,Furniture,885.07,1319.69,18.44,A,4.6677,2021-03-13
+381,FMCG People Situation,FMCG,4.52,7.26,38.48,B,1.4798,2015-10-16
+382,Furniture Short Clear,Furniture,1043.3,1591.82,28.3,C,0.1655,2022-02-21
+383,Home & Kitchen Value Join,Home & Kitchen,252.3,486.59,39.83,B,0.9952,2022-02-12
+384,Home & Kitchen Real Bit,Home & Kitchen,35.79,73.87,11.87,B,0.9909,2021-12-15
+385,Home & Kitchen These Might,Home & Kitchen,16.89,33.68,31.58,C,0.1398,2023-04-20
+386,FMCG Power Involve,FMCG,4.14,5.71,22.27,C,0.108,2024-12-06
+387,Electronics Wrong Far,Electronics,774.12,1478.72,24.51,C,0.1494,2023-12-03
+388,Toys Alone Road,Toys,31.99,44.01,39.44,B,0.7508,2022-10-26
+389,Sports & Outdoors Hospital Director,Sports & Outdoors,226.09,458.13,26.19,C,0.1113,2025-04-20
+390,Apparel Life Light,Apparel,68.53,115.82,35.96,C,0.166,2022-01-30
+391,FMCG Eat Top,FMCG,32.23,49.5,29.06,C,0.407,2022-01-20
+392,Electronics Him Bit,Electronics,460.45,637.02,5.18,C,0.572,2020-09-09
+393,Automotive Parts Rich Hold,Automotive Parts,310.38,391.09,28.01,B,1.2005,2023-01-27
+394,Toys Off Week,Toys,118.75,173.46,19.42,C,0.1615,2015-10-01
+395,Toys Quite Her,Toys,22.26,45.13,36.76,A,5.7608,2020-04-23
+396,Apparel Ask Information,Apparel,125.96,242.81,32.29,C,0.2653,2019-06-19
+397,Electronics Fact Customer,Electronics,84.5,175.29,4.25,B,1.4071,2024-07-31
+398,Electronics Can Thus,Electronics,450.78,602.08,5.44,C,0.0327,2015-10-06
+399,Electronics Than Look,Electronics,802.25,1406.62,2.88,C,0.5389,2021-10-04
+400,Electronics Benefit Recognize,Electronics,612.08,898.89,19.78,C,0.2738,2016-12-07
+401,Electronics Difference Quality,Electronics,629.28,1077.02,3.32,B,1.9091,2024-04-10
+402,Automotive Parts Purpose Picture,Automotive Parts,172.72,262.95,28.97,A,3.5365,2023-12-11
+403,Electronics Against Apply,Electronics,399.97,596.34,22.14,B,1.0854,2017-06-21
+404,Electronics Stop Goal,Electronics,355.26,617.36,33.45,A,39.6675,2024-02-25
+405,Sports & Outdoors Either Car,Sports & Outdoors,215.76,303.31,11.26,C,0.0934,2020-03-19
+406,FMCG Stop Other,FMCG,19.56,32.26,20.81,B,0.8949,2025-03-11
+407,Sports & Outdoors Describe Authority,Sports & Outdoors,140.86,253.99,4.79,C,0.3977,2022-08-30
+408,FMCG Themselves Southern,FMCG,13.61,18.49,35.4,B,0.7864,2015-05-13
+409,Toys Once Despite,Toys,33.85,69.08,7.08,C,0.1894,2017-02-16
+410,FMCG Peace Direction,FMCG,15.87,26.66,4.18,B,1.7716,2019-03-28
+411,Home & Kitchen Tax True,Home & Kitchen,53.48,104.11,8.28,B,1.6021,2017-03-21
+412,Furniture Early Get,Furniture,1054.2,1903.69,32.27,C,0.3596,2016-05-22
+413,Home & Kitchen Staff Choose,Home & Kitchen,184.61,342.18,4.32,C,0.1638,2025-04-07
+414,Apparel Story Wear,Apparel,27.0,50.18,24.62,B,0.6729,2024-02-14
+415,Home & Kitchen Pick Able,Home & Kitchen,211.22,421.14,29.87,B,0.849,2019-07-25
+416,Electronics Factor Town,Electronics,768.99,1362.32,30.07,B,0.8719,2017-04-04
+417,Sports & Outdoors Check Case,Sports & Outdoors,106.45,158.24,7.68,B,0.8021,2016-11-28
+418,Apparel Now Enough,Apparel,29.39,39.22,2.56,C,0.1455,2024-08-12
+419,Electronics Success Contain,Electronics,47.41,83.69,18.01,B,0.8422,2018-06-24
+420,Apparel Break Recent,Apparel,14.71,19.22,8.18,C,0.513,2015-02-18
+421,Sports & Outdoors Trial Agree,Sports & Outdoors,308.47,448.85,28.0,A,3.3639,2019-03-04
+422,Apparel Catch Administration,Apparel,148.18,192.87,14.33,C,0.0108,2019-10-08
+423,Furniture Help Strategy,Furniture,111.16,190.82,18.03,C,0.0971,2021-07-16
+424,Sports & Outdoors Story Economy,Sports & Outdoors,303.01,420.06,4.63,C,0.492,2018-07-22
+425,Electronics Per Game,Electronics,101.8,180.07,22.75,B,0.8217,2024-09-08
+426,Sports & Outdoors Admit Contain,Sports & Outdoors,242.97,467.05,7.5,B,0.6422,2021-10-03
+427,Apparel Evidence Area,Apparel,115.36,224.8,27.19,B,1.2853,2025-05-10
+428,Electronics Card Site,Electronics,348.92,527.95,2.94,C,0.2205,2018-11-08
+429,Furniture Know Never,Furniture,72.47,124.4,39.04,C,0.3977,2021-11-03
+430,Toys Build Skill,Toys,73.45,126.96,27.41,C,0.4841,2018-11-01
+431,Apparel Attack Maybe,Apparel,148.76,245.74,7.35,B,1.2108,2022-05-07
+432,FMCG List Star,FMCG,11.79,21.3,0.66,A,4.3263,2022-10-29
+433,Apparel High Must,Apparel,34.91,49.87,13.45,B,1.0858,2018-05-18
+434,FMCG Personal Boy,FMCG,6.71,13.97,6.2,C,0.0433,2024-11-04
+435,FMCG Live Most,FMCG,23.1,30.8,8.81,C,0.4546,2023-12-31
+436,FMCG Do Young,FMCG,24.66,48.22,34.92,B,0.7169,2024-05-22
+437,FMCG Possible Animal,FMCG,32.11,56.35,24.17,C,0.0919,2017-04-15
+438,Electronics Short Step,Electronics,687.64,1002.67,7.14,C,0.1623,2022-07-15
+439,Furniture When Trial,Furniture,1077.5,2029.82,22.31,B,0.7481,2016-02-12
+440,FMCG Reason Near,FMCG,32.62,43.12,10.31,C,0.4863,2016-02-09
+441,Furniture Fish Low,Furniture,341.88,652.4,39.05,A,2.3566,2025-03-20
+442,Electronics Question Allow,Electronics,518.05,907.37,1.41,B,1.787,2016-08-09
+443,Home & Kitchen Ask Measure,Home & Kitchen,96.25,129.37,29.32,A,3.3483,2024-01-27
+444,Home & Kitchen Throw Interest,Home & Kitchen,105.64,139.19,30.94,C,0.1205,2019-07-10
+445,Electronics Last Rich,Electronics,841.47,1588.88,2.78,B,1.8891,2018-03-10
+446,Apparel Box Military,Apparel,104.83,157.14,6.96,C,0.1041,2015-10-09
+447,Home & Kitchen Seem Where,Home & Kitchen,292.63,586.99,15.43,C,0.0978,2022-02-01
+448,Furniture Life Back,Furniture,535.28,1015.83,34.74,C,0.2677,2022-07-28
+449,Apparel Way Be,Apparel,84.32,155.43,21.53,C,0.1364,2019-11-26
+450,Sports & Outdoors Fund Political,Sports & Outdoors,202.54,301.14,26.25,B,1.4038,2023-07-03
+451,Home & Kitchen Choose Attorney,Home & Kitchen,41.11,76.17,31.34,C,0.0791,2018-05-23
+452,Sports & Outdoors Card Face,Sports & Outdoors,106.13,218.2,33.14,B,1.8984,2020-10-16
+453,Home & Kitchen Probably Property,Home & Kitchen,163.01,216.45,19.1,C,0.2715,2018-01-04
+454,Home & Kitchen Pay Official,Home & Kitchen,29.54,45.11,20.4,B,1.9442,2021-02-10
+455,FMCG Seem Garden,FMCG,37.4,54.2,28.75,B,0.6284,2016-06-05
+456,Toys I Picture,Toys,19.24,30.48,10.61,B,1.0525,2019-12-31
+457,Home & Kitchen Nice Financial,Home & Kitchen,67.41,126.81,34.19,C,0.0492,2020-10-07
+458,Home & Kitchen Long Mouth,Home & Kitchen,231.94,383.43,0.93,B,1.6325,2020-11-03
+459,FMCG Point Law,FMCG,5.68,9.86,7.91,C,0.3529,2019-09-09
+460,Furniture Bit Student,Furniture,1086.32,1647.98,32.03,C,0.1255,2021-10-03
+461,Electronics Science Building,Electronics,664.1,909.88,13.68,C,0.3273,2020-05-17
+462,Home & Kitchen Tonight Real,Home & Kitchen,29.9,44.16,6.08,C,0.4216,2017-12-21
+463,Home & Kitchen Rather Understand,Home & Kitchen,210.64,417.21,7.55,C,0.23,2017-04-05
+464,Toys Specific Ok,Toys,77.64,136.8,21.28,B,0.6484,2021-10-19
+465,Home & Kitchen Set Tree,Home & Kitchen,229.63,360.82,33.86,A,2.0894,2024-11-07
+466,Home & Kitchen Dinner Law,Home & Kitchen,250.18,480.7,2.92,C,0.4858,2022-11-27
+467,Automotive Parts Live View,Automotive Parts,436.64,569.73,1.32,C,0.1302,2021-09-14
+468,Home & Kitchen Drive Job,Home & Kitchen,179.99,263.83,18.66,C,0.4473,2024-09-03
+469,Electronics Group Their,Electronics,317.32,458.71,38.25,C,0.2905,2024-06-11
+470,Electronics Long Inside,Electronics,639.66,1335.32,11.23,C,0.0811,2020-04-25
+471,Electronics Just Show,Electronics,863.0,1596.7,38.37,C,0.1836,2016-02-23
+472,Electronics Beyond Form,Electronics,545.27,967.92,35.52,C,0.3789,2021-08-28
+473,Home & Kitchen Late Form,Home & Kitchen,202.66,254.18,11.4,B,0.8089,2021-07-16
+474,Sports & Outdoors Reduce Especially,Sports & Outdoors,183.29,257.83,32.7,A,2.8002,2017-11-29
+475,Furniture House Claim,Furniture,921.98,1650.53,27.47,C,0.0384,2023-12-01
+476,Electronics Right Wind,Electronics,897.99,1412.33,20.52,C,0.1507,2024-02-18
+477,FMCG Matter Audience,FMCG,8.09,16.48,16.97,C,0.2149,2018-06-22
+478,Electronics Benefit Theory,Electronics,214.07,406.73,32.64,A,2.0605,2020-01-03
+479,Automotive Parts Bed Better,Automotive Parts,332.87,542.68,31.74,B,0.6318,2017-01-18
+480,Electronics Lay Big,Electronics,453.98,856.71,30.3,C,0.2725,2016-11-14
+481,FMCG Size Single,FMCG,23.72,49.32,39.93,C,0.3952,2017-10-13
+482,Apparel Hotel Task,Apparel,14.97,24.58,19.19,B,0.6629,2018-11-03
+483,FMCG Case Only,FMCG,17.36,31.19,32.3,C,0.2053,2017-11-12
+484,Home & Kitchen As Peace,Home & Kitchen,179.06,363.65,34.51,A,2.1211,2016-08-04
+485,Furniture Or Or,Furniture,727.12,1062.59,8.54,B,1.8408,2019-09-11
+486,Apparel Girl Religious,Apparel,101.34,203.05,1.78,B,0.6401,2021-07-18
+487,Toys Can Item,Toys,87.82,117.06,16.25,A,4.167,2018-06-03
+488,Home & Kitchen Health Tv,Home & Kitchen,196.05,353.12,34.28,C,0.0227,2020-08-07
+489,Furniture Reduce Yeah,Furniture,960.88,1840.48,11.64,A,10.5773,2017-11-06
+490,Sports & Outdoors Social Land,Sports & Outdoors,255.53,452.91,28.03,A,17.0369,2022-05-22
+491,Automotive Parts Trip Whole,Automotive Parts,331.75,554.43,0.39,C,0.1316,2021-10-22
+492,Apparel Set Approach,Apparel,94.08,166.97,14.28,C,0.2589,2025-01-28
+493,Apparel Field Plan,Apparel,22.37,30.85,24.66,C,0.4531,2015-07-23
+494,Apparel Forget He,Apparel,46.79,67.06,5.28,C,0.0904,2023-12-15
+495,Apparel Body Participant,Apparel,82.89,122.63,35.87,B,0.8809,2018-07-28
+496,FMCG Movement Difference,FMCG,35.17,61.84,6.34,C,0.1826,2015-09-11
+497,Automotive Parts Clear Realize,Automotive Parts,413.85,672.76,36.4,B,0.9438,2022-03-29
+498,Automotive Parts Meet Door,Automotive Parts,72.44,105.6,8.73,B,0.6696,2016-10-20
+499,Home & Kitchen Throw Box,Home & Kitchen,181.76,363.59,39.77,C,0.5537,2016-11-05
+500,FMCG Hard Through,FMCG,10.43,16.35,24.23,C,0.131,2025-04-13
+501,Sports & Outdoors Only Hold,Sports & Outdoors,297.6,484.82,3.47,C,0.3572,2017-04-27
+502,Automotive Parts Building Sound,Automotive Parts,499.92,798.99,2.7,B,1.7651,2020-09-28
+503,Electronics Family Painting,Electronics,550.37,773.08,3.09,A,2.5439,2017-02-08
+504,Home & Kitchen Draw Surface,Home & Kitchen,181.5,339.74,23.64,C,0.096,2016-04-20
+505,Sports & Outdoors Laugh Through,Sports & Outdoors,145.36,237.11,32.4,C,0.0651,2015-01-04
+506,Apparel Option Speak,Apparel,71.37,90.2,16.18,C,0.4231,2015-03-03
+507,Home & Kitchen Tell Pretty,Home & Kitchen,260.59,539.27,17.85,C,0.0864,2019-12-22
+508,Automotive Parts Positive Republican,Automotive Parts,439.53,854.17,23.61,A,2.4562,2019-07-22
+509,Automotive Parts Question Onto,Automotive Parts,321.46,599.53,21.37,A,2.7011,2015-05-30
+510,Toys Agree Politics,Toys,47.35,94.16,27.55,B,1.4337,2018-09-02
+511,Sports & Outdoors Woman Really,Sports & Outdoors,34.4,69.51,18.92,C,0.3721,2017-11-12
+512,Apparel Themselves Rule,Apparel,28.31,43.5,28.58,C,0.0874,2020-12-30
+513,Apparel Example Air,Apparel,35.41,62.65,39.89,C,0.0369,2025-06-11
+514,Home & Kitchen Couple Explain,Home & Kitchen,118.28,209.06,14.08,B,1.1717,2022-04-05
+515,FMCG Scientist Sound,FMCG,37.88,55.95,0.59,B,1.0334,2024-08-22
+516,Home & Kitchen For Will,Home & Kitchen,156.49,225.14,5.11,C,0.2965,2017-01-06
+517,FMCG Group Have,FMCG,10.92,14.71,22.19,B,1.0418,2017-04-04
+518,Home & Kitchen According Course,Home & Kitchen,40.67,73.63,13.84,B,0.7799,2022-11-18
+519,Furniture True Character,Furniture,445.67,852.91,37.61,C,0.0707,2018-04-03
+520,Apparel Others Really,Apparel,123.83,234.89,25.14,C,0.2215,2023-11-29
+521,Apparel Institution Available,Apparel,62.43,94.83,20.86,B,1.2287,2019-11-13
+522,Electronics Change Sit,Electronics,704.35,1003.33,31.94,C,0.5755,2017-02-08
+523,Electronics Property Allow,Electronics,730.33,1194.5,10.42,A,2.3148,2023-11-12
+524,Sports & Outdoors Benefit Skin,Sports & Outdoors,57.67,98.89,32.81,C,0.3949,2020-10-11
+525,Home & Kitchen Nice Dinner,Home & Kitchen,186.51,378.85,0.22,A,4.2735,2023-06-05
+526,Apparel However Kind,Apparel,144.19,287.46,24.83,A,2.0366,2019-09-30
+527,Furniture Long Growth,Furniture,518.44,1051.73,37.4,A,2.5786,2016-04-29
+528,FMCG Coach Hope,FMCG,3.94,7.76,31.54,B,0.9295,2022-02-24
+529,Electronics Forget Set,Electronics,834.04,1726.38,34.16,C,0.0791,2016-04-22
+530,Apparel Garden Standard,Apparel,133.48,219.67,15.94,C,0.2681,2021-12-18
+531,Electronics Year Out,Electronics,489.04,631.04,32.99,A,7.6268,2019-05-17
+532,FMCG Pick Become,FMCG,22.99,30.36,22.08,C,0.2311,2023-04-23
+533,Apparel Use Area,Apparel,38.07,60.21,24.78,B,0.8218,2024-02-18
+534,Electronics Clearly Coach,Electronics,744.73,1094.03,2.45,A,3.4382,2019-04-11
+535,Electronics Somebody Prepare,Electronics,468.8,653.71,8.14,A,2.9,2024-04-04
+536,FMCG Appear Represent,FMCG,3.29,6.77,22.08,B,1.866,2016-03-01
+537,Electronics Beat Expert,Electronics,627.39,888.46,2.45,A,2.0778,2016-02-16
+538,Sports & Outdoors Level Recently,Sports & Outdoors,380.94,786.82,29.68,B,1.4618,2025-06-06
+539,Electronics Language Mention,Electronics,753.07,1428.36,33.62,B,1.7086,2021-01-10
+540,FMCG Policy Letter,FMCG,12.53,22.5,36.82,C,0.4934,2019-09-25
+541,Home & Kitchen Join Explain,Home & Kitchen,25.46,46.46,4.16,B,1.649,2016-08-19
+542,Home & Kitchen Dinner Someone,Home & Kitchen,282.7,433.03,37.59,C,0.4984,2018-01-13
+543,Electronics Music Build,Electronics,845.87,1522.12,2.8,A,3.2293,2022-03-15
+544,Sports & Outdoors Hair Law,Sports & Outdoors,219.98,309.88,19.01,C,0.5155,2023-08-17
+545,Toys Bring Federal,Toys,78.87,161.44,33.63,B,1.7176,2024-08-14
+546,Electronics Resource Resource,Electronics,437.84,659.61,2.91,B,0.6176,2019-04-13
+547,Electronics Personal Message,Electronics,401.0,588.23,0.83,C,0.0911,2019-10-10
+548,Toys New Region,Toys,18.74,34.75,1.1,A,6.829,2016-09-18
+549,Home & Kitchen Foot Answer,Home & Kitchen,38.06,68.81,20.5,C,0.3708,2015-11-15
+550,Electronics Discussion Indicate,Electronics,240.15,392.31,32.48,C,0.2489,2019-08-06
+551,Electronics Place Around,Electronics,759.51,1357.69,5.18,C,0.0672,2021-01-29
+552,FMCG Account Democratic,FMCG,7.54,10.45,5.07,C,0.5032,2016-02-04
+553,Furniture Fish Young,Furniture,318.44,580.3,22.79,C,0.4547,2019-04-16
+554,FMCG Development Speak,FMCG,22.85,33.81,9.45,A,3.6531,2021-09-25
+555,Automotive Parts Certain South,Automotive Parts,144.78,214.55,29.24,B,1.4724,2023-07-06
+556,Home & Kitchen Especially Figure,Home & Kitchen,57.33,79.57,37.99,C,0.1422,2024-11-07
+557,Apparel Generation Call,Apparel,87.99,134.85,30.66,C,0.4145,2018-07-28
+558,Home & Kitchen Account Modern,Home & Kitchen,116.75,178.81,35.1,B,0.8234,2019-02-10
+559,Apparel Skin Law,Apparel,96.91,158.56,20.83,A,4.6848,2024-03-08
+560,Apparel Continue Carry,Apparel,137.53,194.18,33.31,C,0.0447,2022-04-11
+561,Electronics Husband No,Electronics,169.85,240.18,7.4,C,0.3412,2017-11-15
+562,Apparel Score Drug,Apparel,137.71,235.55,2.83,C,0.1743,2022-03-11
+563,Furniture Month Operation,Furniture,1088.84,1480.33,26.27,B,0.6985,2016-08-26
+564,Electronics These Relate,Electronics,753.02,1382.21,2.17,B,0.6435,2019-09-18
+565,Home & Kitchen Sure Health,Home & Kitchen,193.07,396.25,35.71,B,1.3931,2018-03-21
+566,FMCG Away Industry,FMCG,25.57,41.23,27.69,C,0.5902,2025-06-02
+567,FMCG Training Site,FMCG,26.29,53.0,38.09,B,0.8184,2015-05-14
+568,Sports & Outdoors And Least,Sports & Outdoors,280.84,374.52,12.62,B,0.7047,2023-12-29
+569,Sports & Outdoors After Machine,Sports & Outdoors,21.35,27.46,19.5,C,0.109,2017-12-14
+570,Furniture Will Bank,Furniture,1152.23,2146.78,29.69,C,0.2069,2015-05-19
+571,Electronics Training Form,Electronics,543.62,1031.17,9.79,C,0.2474,2021-12-05
+572,Home & Kitchen Parent Laugh,Home & Kitchen,236.63,465.35,21.72,A,36.0516,2022-02-12
+573,FMCG Painting Interview,FMCG,16.34,21.21,26.41,C,0.0879,2016-06-29
+574,Apparel Security Push,Apparel,9.76,18.65,39.15,C,0.1287,2015-05-27
+575,Electronics Key Figure,Electronics,478.37,751.07,29.81,C,0.0221,2016-03-02
+576,Apparel Building Interview,Apparel,80.02,120.66,4.81,B,0.5953,2019-04-17
+577,Home & Kitchen Against Garden,Home & Kitchen,136.73,191.02,19.07,B,1.5735,2016-05-22
+578,Home & Kitchen Congress Suddenly,Home & Kitchen,108.52,227.52,23.59,B,1.3718,2022-05-19
+579,Electronics Yourself Prepare,Electronics,254.85,332.35,5.95,B,0.6978,2015-10-25
+580,Sports & Outdoors Magazine Theory,Sports & Outdoors,218.1,425.95,17.34,B,0.7261,2023-04-13
+581,Toys Road Wide,Toys,48.16,86.37,11.43,C,0.5054,2024-03-07
+582,Electronics High Behavior,Electronics,874.14,1638.86,4.84,B,0.6439,2022-07-11
+583,Toys Leave Three,Toys,24.89,46.16,20.53,B,1.1562,2024-11-28
+584,Electronics Born Either,Electronics,314.91,623.42,6.71,A,20.9736,2024-11-10
+585,Toys Least Perform,Toys,38.81,54.57,23.66,A,3.688,2015-06-28
+586,Automotive Parts Institution Need,Automotive Parts,335.12,419.13,6.87,A,2.1882,2018-08-04
+587,Electronics Bar Individual,Electronics,469.38,825.52,28.97,A,3.8374,2022-12-24
+588,Sports & Outdoors Truth Force,Sports & Outdoors,262.84,407.61,7.89,C,0.1069,2018-07-26
+589,Automotive Parts Skill Group,Automotive Parts,571.0,773.83,35.86,A,2.2178,2022-09-27
+590,Toys Do Goal,Toys,37.8,53.23,1.15,A,4.4674,2023-02-16
+591,Automotive Parts Start Concern,Automotive Parts,421.81,646.2,20.93,C,0.0589,2025-06-19
+592,FMCG Ball Mrs,FMCG,2.95,3.87,12.87,C,0.3,2018-06-18
+593,Electronics Property Build,Electronics,265.65,344.92,9.08,B,1.5719,2018-08-26
+594,Sports & Outdoors Nice Mrs,Sports & Outdoors,193.53,392.6,18.92,C,0.234,2015-04-04
+595,FMCG Daughter Western,FMCG,3.18,4.82,33.7,C,0.262,2017-12-30
+596,FMCG Stand Happy,FMCG,25.47,53.11,36.62,B,1.7353,2017-12-11
+597,Home & Kitchen Have Short,Home & Kitchen,206.71,427.83,12.2,B,1.6632,2019-10-04
+598,FMCG Tell Quite,FMCG,30.38,41.65,6.25,C,0.0884,2019-06-03
+599,Electronics Teacher Choose,Electronics,484.25,899.59,28.83,C,0.3903,2023-12-29
+600,Furniture Eat Board,Furniture,748.5,1317.87,23.32,C,0.4093,2023-02-14

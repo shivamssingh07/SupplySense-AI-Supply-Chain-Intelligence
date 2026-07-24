@@ -1,0 +1,151 @@
+supplier_id,supplier_name,country_id,category,risk_tier,reliability_score,avg_lead_time_days,onboarded_date
+1,"Vaughn, Marquez and Ross",3,Electronics Components,High,0.623,24.0,2018-01-09
+2,"Santos, Kim and Holmes",9,Electronics Components,Low,0.99,7.6,2015-07-25
+3,Wright Inc,1,Logistics Services,Low,0.952,8.9,2016-09-11
+4,Smith-Spencer,5,Packaging,Medium,0.792,15.4,2014-03-22
+5,"Robinson, Jones and Welch",7,Raw Materials,Medium,0.843,10.8,2019-07-21
+6,Jones Inc,15,Packaging,High,0.572,17.0,2015-01-30
+7,Jones-Young,10,Packaging,Medium,0.805,12.0,2018-01-14
+8,"Washington, Ryan and Cummings",14,Logistics Services,Low,0.935,7.3,2015-05-13
+9,"Johnston, Sanchez and Kennedy",6,Textiles,Low,0.926,6.7,2014-08-26
+10,Lee-Davis,7,Electronics Components,High,0.69,19.6,2024-01-25
+11,Gomez-Jenkins,7,Raw Materials,Medium,0.837,9.5,2015-01-05
+12,"Brown, Valdez and Lucas",14,Finished Goods,High,0.683,19.8,2011-01-09
+13,Powell LLC,15,Raw Materials,Low,0.896,6.1,2015-06-28
+14,Wright and Sons,15,Electronics Components,Medium,0.865,8.6,2017-09-18
+15,"West, Henderson and Ramirez",12,Raw Materials,Medium,0.901,11.4,2011-05-17
+16,Baxter Inc,8,Raw Materials,Low,0.881,7.4,2014-06-07
+17,Morton-Chase,9,Logistics Services,Medium,0.776,14.3,2012-05-29
+18,Williams PLC,15,Raw Materials,Medium,0.887,12.1,2017-04-04
+19,Novak and Sons,5,Raw Materials,Low,0.92,6.3,2020-06-25
+20,Russell Group,6,Logistics Services,Low,0.99,9.2,2024-01-16
+21,Hancock Inc,14,Electronics Components,Medium,0.798,12.6,2015-08-23
+22,Gray Group,6,Textiles,Low,0.99,3.8,2022-07-07
+23,House-Glover,4,Raw Materials,Low,0.937,4.2,2013-02-09
+24,Henderson-Bernard,9,Raw Materials,Low,0.943,7.0,2021-04-25
+25,"Stanley, Tucker and Lee",5,Raw Materials,Low,0.99,7.0,2018-02-27
+26,Novak PLC,14,Textiles,High,0.632,20.5,2020-12-28
+27,"Daniels, Adkins and Brown",14,Finished Goods,Medium,0.773,8.5,2020-12-14
+28,"Woods, Calhoun and Schmidt",5,Packaging,Low,0.908,3.0,2017-09-20
+29,Yu Inc,8,Electronics Components,High,0.673,16.5,2013-09-25
+30,Jones Inc,15,Raw Materials,High,0.572,19.7,2017-08-18
+31,"Hensley, Powell and David",12,Finished Goods,Low,0.962,5.3,2021-12-26
+32,"Sanchez, Wheeler and Harvey",4,Electronics Components,Medium,0.793,13.8,2024-01-27
+33,Sandoval-Cunningham,9,Finished Goods,Low,0.987,5.9,2023-06-13
+34,Donovan-Harris,10,Textiles,High,0.53,27.4,2012-08-18
+35,"Edwards, Baker and Anderson",10,Logistics Services,Medium,0.781,8.5,2018-08-30
+36,"Evans, Stewart and Walton",1,Packaging,Medium,0.736,12.8,2011-07-08
+37,Smith PLC,5,Raw Materials,Low,0.889,9.8,2019-09-13
+38,"Ferrell, Jones and Lewis",13,Electronics Components,High,0.662,21.0,2024-05-21
+39,Anderson-Bailey,4,Logistics Services,Low,0.921,9.9,2010-10-06
+40,Suarez LLC,5,Finished Goods,Low,0.917,7.1,2019-07-09
+41,Moore-Bass,5,Finished Goods,Low,0.922,9.6,2023-09-16
+42,"Turner, Riggs and Roman",3,Packaging,Medium,0.83,15.3,2022-04-13
+43,"Smith, Montoya and Evans",3,Raw Materials,Low,0.88,7.2,2015-09-10
+44,"Garcia, Humphrey and Baker",6,Logistics Services,High,0.685,24.5,2011-07-05
+45,Newton and Sons,14,Textiles,Medium,0.853,13.9,2023-05-25
+46,Campbell-Clark,1,Logistics Services,Low,0.949,8.3,2023-05-11
+47,Harris-Walters,5,Logistics Services,Low,0.958,5.9,2018-05-24
+48,Wagner-King,1,Electronics Components,Low,0.945,8.5,2024-03-11
+49,Davis Group,9,Electronics Components,Medium,0.922,11.9,2010-01-25
+50,Williams-Cook,4,Electronics Components,Medium,0.816,10.2,2018-12-09
+51,Walsh LLC,12,Logistics Services,Low,0.915,8.4,2010-07-24
+52,Figueroa PLC,9,Finished Goods,Medium,0.782,13.6,2023-07-26
+53,"Patterson, Smith and Jones",12,Packaging,Low,0.878,7.4,2019-11-12
+54,"Mckee, Gardner and Davenport",10,Logistics Services,Medium,0.758,12.9,2023-03-30
+55,"Tran, Jordan and Williams",7,Finished Goods,High,0.606,21.0,2018-02-27
+56,Nolan-Flynn,13,Logistics Services,Medium,0.816,11.1,2011-03-17
+57,Nolan and Sons,8,Logistics Services,Medium,0.837,13.9,2010-05-21
+58,"Wright, Garcia and Deleon",15,Raw Materials,Medium,0.823,12.9,2014-11-12
+59,Dickson-Brady,15,Packaging,Low,0.892,5.5,2020-10-11
+60,Hancock and Sons,9,Textiles,Low,0.975,4.8,2012-03-10
+61,Johnson-Doyle,11,Textiles,Low,0.967,6.9,2022-05-10
+62,Patton-Jenkins,4,Raw Materials,Low,0.922,7.1,2013-06-22
+63,"Shields, Cochran and Adams",13,Electronics Components,Medium,0.787,9.4,2017-03-13
+64,"Rodriguez, Brennan and Garrison",11,Finished Goods,Medium,0.847,9.4,2012-12-11
+65,Gonzalez Group,14,Textiles,Medium,0.829,12.1,2016-10-02
+66,Torres-Pope,5,Raw Materials,Low,0.858,6.4,2016-07-22
+67,Walker Ltd,12,Finished Goods,Medium,0.817,11.2,2010-01-29
+68,Ross LLC,8,Electronics Components,Low,0.943,6.9,2018-03-26
+69,Rasmussen LLC,3,Electronics Components,Low,0.885,7.4,2021-05-28
+70,May-Ross,3,Finished Goods,Medium,0.829,12.8,2023-07-29
+71,"Rivera, Johnson and Wiley",9,Packaging,High,0.577,20.4,2014-10-18
+72,White-Estes,5,Finished Goods,Medium,0.887,13.5,2022-10-07
+73,Johnson-Carlson,2,Electronics Components,Low,0.99,4.2,2022-09-28
+74,Chandler-Edwards,7,Textiles,Medium,0.807,11.1,2024-04-30
+75,"Joyce, Wilson and Lam",10,Raw Materials,Low,0.948,7.0,2015-05-30
+76,Scott Ltd,5,Logistics Services,High,0.53,21.7,2022-05-03
+77,Smith-Frost,15,Raw Materials,Medium,0.762,12.0,2018-03-12
+78,"Mcdaniel, Bentley and Mclaughlin",12,Textiles,Low,0.915,7.0,2010-11-05
+79,Diaz Inc,8,Packaging,Low,0.876,7.3,2013-12-02
+80,"Mccall, Hanson and Alvarado",15,Packaging,Low,0.966,8.4,2019-09-29
+81,Cortez LLC,7,Raw Materials,High,0.75,17.0,2012-04-30
+82,"Parker, Ortiz and Powell",3,Textiles,Low,0.871,5.2,2016-04-20
+83,Spencer-Lee,1,Raw Materials,Medium,0.778,10.7,2021-03-27
+84,"Bentley, Byrd and Orr",15,Finished Goods,Medium,0.832,12.0,2012-03-03
+85,"Carroll, Sullivan and Bass",15,Textiles,Medium,0.901,14.5,2017-03-14
+86,Mitchell-Jordan,12,Logistics Services,Low,0.869,6.4,2013-02-11
+87,"Lawson, Morris and Ramos",2,Textiles,High,0.662,24.1,2017-10-11
+88,"Lewis, Kennedy and Santana",5,Electronics Components,Low,0.99,4.4,2013-06-28
+89,"Jackson, Miller and Robertson",1,Textiles,Medium,0.737,9.6,2023-12-30
+90,"Harvey, Davis and Crane",1,Textiles,Medium,0.756,14.4,2011-02-11
+91,Chambers and Sons,4,Electronics Components,Medium,0.799,13.7,2023-12-21
+92,Hernandez Inc,9,Raw Materials,High,0.624,24.8,2021-06-24
+93,Riggs PLC,1,Logistics Services,Low,0.971,6.5,2022-05-28
+94,Gibson Ltd,15,Raw Materials,Low,0.942,8.6,2022-05-06
+95,"Lee, Horton and Snyder",7,Finished Goods,Low,0.841,6.0,2012-09-20
+96,Hernandez Ltd,4,Electronics Components,Low,0.956,5.7,2023-07-02
+97,Stafford Inc,8,Raw Materials,Low,0.901,7.7,2018-08-13
+98,Robinson-Brock,12,Textiles,Low,0.99,4.7,2023-12-13
+99,"Holmes, Williams and Wright",5,Raw Materials,Low,0.899,7.6,2022-09-24
+100,Bryant Group,1,Textiles,Low,0.898,7.2,2018-05-28
+101,"Schmidt, Hansen and Stewart",1,Textiles,Low,0.957,6.8,2015-06-06
+102,Salazar-Ball,13,Raw Materials,Medium,0.858,18.1,2011-09-14
+103,"Simmons, Meadows and Griffin",2,Electronics Components,Medium,0.842,8.6,2011-06-20
+104,Manning Group,10,Textiles,Low,0.846,10.1,2015-08-26
+105,Green-Wright,6,Finished Goods,Low,0.957,6.7,2021-10-04
+106,"Ramirez, Strickland and Washington",12,Raw Materials,Low,0.878,5.1,2017-04-29
+107,Hill Inc,1,Logistics Services,Medium,0.832,12.3,2016-12-25
+108,"Mitchell, Nelson and Flores",14,Electronics Components,Low,0.859,5.4,2013-07-18
+109,"Miller, Hernandez and Reyes",11,Raw Materials,Low,0.952,5.9,2018-03-08
+110,Mccarthy Inc,7,Logistics Services,Low,0.89,7.6,2019-04-02
+111,Russell-Daniels,4,Raw Materials,Low,0.866,7.8,2024-03-28
+112,Brown-Wall,15,Finished Goods,Low,0.966,6.1,2020-07-29
+113,Stein-Silva,5,Logistics Services,Medium,0.832,10.4,2018-10-21
+114,"Smith, Gilmore and Johnston",8,Finished Goods,Medium,0.789,11.8,2023-03-12
+115,Smith-Bell,6,Finished Goods,Medium,0.893,9.3,2016-02-29
+116,Castaneda-Ashley,4,Packaging,Medium,0.798,13.1,2023-07-22
+117,Medina-Navarro,7,Raw Materials,Medium,0.822,15.6,2015-05-14
+118,"Hurst, Freeman and Nelson",3,Finished Goods,Low,0.943,4.2,2011-11-08
+119,Johnson-Rogers,1,Logistics Services,Medium,0.789,11.5,2016-01-21
+120,"Yates, Ramsey and Pittman",5,Raw Materials,Low,0.954,5.7,2011-11-13
+121,Hooper PLC,2,Logistics Services,Low,0.903,7.2,2011-09-19
+122,Meadows PLC,7,Packaging,Medium,0.799,8.0,2022-10-10
+123,"Alvarado, Miller and Patterson",13,Finished Goods,Low,0.99,6.8,2021-07-10
+124,White-Green,3,Raw Materials,Low,0.878,9.8,2013-03-17
+125,Lewis-Murphy,1,Finished Goods,Medium,0.699,15.3,2022-02-22
+126,Ramirez-Bean,2,Electronics Components,High,0.731,18.1,2010-12-31
+127,King-Miller,8,Electronics Components,High,0.777,23.8,2014-02-14
+128,Curry Inc,5,Textiles,Low,0.91,7.1,2020-03-27
+129,Walker-Jones,8,Raw Materials,Low,0.833,7.0,2014-05-28
+130,"Williams, Johnson and Wright",1,Packaging,Medium,0.804,11.6,2020-08-04
+131,Howell and Sons,5,Finished Goods,Low,0.916,8.7,2022-09-04
+132,Wells Inc,7,Raw Materials,Medium,0.811,12.2,2010-12-16
+133,"Gould, Marshall and Scott",7,Electronics Components,Low,0.874,7.5,2010-05-07
+134,Jackson-Lawson,9,Packaging,Low,0.959,7.9,2023-08-18
+135,"Higgins, Strickland and Martin",12,Finished Goods,Low,0.956,5.3,2017-07-18
+136,Rodriguez-Johnson,8,Logistics Services,Medium,0.745,8.1,2017-05-05
+137,Johnston-Odonnell,13,Logistics Services,Low,0.965,8.4,2016-09-21
+138,Sanders-Espinoza,8,Electronics Components,Low,0.99,8.3,2016-04-14
+139,Vargas Ltd,4,Raw Materials,Low,0.939,7.3,2020-01-03
+140,Garcia LLC,4,Raw Materials,Low,0.913,8.3,2018-05-28
+141,"Burke, Martinez and Riggs",5,Finished Goods,Low,0.923,7.7,2012-05-15
+142,Reed Group,9,Raw Materials,Medium,0.851,12.5,2019-02-01
+143,"Wood, Hunter and Peterson",4,Electronics Components,Low,0.843,7.4,2019-09-09
+144,Short-Garcia,14,Logistics Services,Medium,0.828,15.1,2011-08-25
+145,Reid-Poole,8,Logistics Services,Medium,0.8,15.9,2015-06-18
+146,"Hernandez, Thompson and Boyd",13,Logistics Services,Low,0.99,2.6,2021-06-17
+147,"Nelson, Morton and Medina",11,Electronics Components,Low,0.921,7.6,2018-12-21
+148,Marshall-Petersen,6,Finished Goods,Medium,0.903,15.1,2011-12-24
+149,"Adams, Christian and Rivas",4,Finished Goods,Low,0.875,4.4,2010-08-01
+150,Ramirez Group,12,Electronics Components,Low,0.959,7.7,2018-06-05

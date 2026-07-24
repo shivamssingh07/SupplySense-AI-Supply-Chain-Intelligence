@@ -1,0 +1,40 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: SupplySense-AI
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Referential integrity check
+        run: python -m src.database.integrity
+
+      - name: ETL data quality audit
+        run: python -m src.etl.clean_validate
+
+      - name: Build DuckDB database + views
+        run: python -m src.database.load_duckdb
+
+      - name: SQL query catalog validation
+        run: python -m src.database.query_runner
+
+      - name: Run unit + integration tests
+        run: python -m pytest tests/ -v

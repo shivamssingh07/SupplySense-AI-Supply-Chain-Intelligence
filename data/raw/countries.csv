@@ -1,0 +1,16 @@
+country_id,country_name,region_group,currency
+1,USA,North America,USD
+2,Canada,North America,CAD
+3,Mexico,North America,MXN
+4,UK,Europe,GBP
+5,Germany,Europe,EUR
+6,France,Europe,EUR
+7,Netherlands,Europe,EUR
+8,India,Asia,INR
+9,China,Asia,CNY
+10,Japan,Asia,JPY
+11,Vietnam,Asia,VND
+12,Singapore,Asia,SGD
+13,Brazil,South America,BRL
+14,Australia,Oceania,AUD
+15,UAE,Middle East,AED

@@ -1,0 +1,23 @@
+# SupplySense AI — Pipeline image
+# Runs the full data pipeline: integrity check -> ETL audit -> DuckDB build ->
+# SQL validation -> feature engineering -> ML training -> recommendations.
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# System deps for xgboost/lightgbm/catboost wheels
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgomp1 build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+# The pipeline expects data/raw/*.csv one level above SupplySense-AI/ (see
+# src/config/settings.py REPO_ROOT). Mount it as a volume at run time:
+#   docker run -v /path/to/data:/data supplysense-pipeline
+ENV PYTHONPATH=/app
+
+CMD ["python", "run_pipeline.py"]
