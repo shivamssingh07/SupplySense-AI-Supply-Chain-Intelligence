@@ -1,0 +1,434 @@
+[
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Vaughn, Marquez and Ross",
+    "priority":"High",
+    "reason":"Vaughn, Marquez and Ross has a 25.6% PO delay rate and 89 recorded risk events totaling $8,146,589 in estimated impact (reliability score: 0.62). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":8146588.6500000004
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"King-Miller",
+    "priority":"High",
+    "reason":"King-Miller has a 10.9% PO delay rate and 95 recorded risk events totaling $8,028,387 in estimated impact (reliability score: 0.78). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":8028386.9699999997
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Jones Inc",
+    "priority":"High",
+    "reason":"Jones Inc has a 24.6% PO delay rate and 85 recorded risk events totaling $7,270,557 in estimated impact (reliability score: 0.57). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":7270556.9299999997
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Hernandez Inc",
+    "priority":"High",
+    "reason":"Hernandez Inc has a 29.7% PO delay rate and 78 recorded risk events totaling $6,839,491 in estimated impact (reliability score: 0.62). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6839491.4400000004
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Jones Inc",
+    "priority":"High",
+    "reason":"Jones Inc has a 29.1% PO delay rate and 86 recorded risk events totaling $6,667,073 in estimated impact (reliability score: 0.57). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6667073.3099999996
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Scott Ltd",
+    "priority":"High",
+    "reason":"Scott Ltd has a 35.9% PO delay rate and 76 recorded risk events totaling $6,597,420 in estimated impact (reliability score: 0.53). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6597420.0999999996
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Brown, Valdez and Lucas",
+    "priority":"High",
+    "reason":"Brown, Valdez and Lucas has a 23.6% PO delay rate and 99 recorded risk events totaling $6,364,013 in estimated impact (reliability score: 0.68). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6364013.3700000001
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Lee-Davis",
+    "priority":"High",
+    "reason":"Lee-Davis has a 24.3% PO delay rate and 77 recorded risk events totaling $6,249,411 in estimated impact (reliability score: 0.69). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6249411.2300000004
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Lawson, Morris and Ramos",
+    "priority":"High",
+    "reason":"Lawson, Morris and Ramos has a 23.1% PO delay rate and 87 recorded risk events totaling $6,083,573 in estimated impact (reliability score: 0.66). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6083573.2999999998
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Rivera, Johnson and Wiley",
+    "priority":"High",
+    "reason":"Rivera, Johnson and Wiley has a 30.2% PO delay rate and 97 recorded risk events totaling $6,064,332 in estimated impact (reliability score: 0.58). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":6064331.8399999999
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Cortez LLC",
+    "priority":"High",
+    "reason":"Cortez LLC has a 21.8% PO delay rate and 70 recorded risk events totaling $5,989,450 in estimated impact (reliability score: 0.75). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":5989450.0899999999
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Yu Inc",
+    "priority":"High",
+    "reason":"Yu Inc has a 22.4% PO delay rate and 90 recorded risk events totaling $5,969,997 in estimated impact (reliability score: 0.67). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":5969996.7999999998
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Novak PLC",
+    "priority":"High",
+    "reason":"Novak PLC has a 25.9% PO delay rate and 78 recorded risk events totaling $5,800,467 in estimated impact (reliability score: 0.63). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":5800467.0599999996
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Ferrell, Jones and Lewis",
+    "priority":"High",
+    "reason":"Ferrell, Jones and Lewis has a 19.1% PO delay rate and 80 recorded risk events totaling $5,472,513 in estimated impact (reliability score: 0.66). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":5472513.0099999998
+  },
+  {
+    "category":"Supplier",
+    "action":"Evaluate Supplier Replacement",
+    "entity":"Garcia, Humphrey and Baker",
+    "priority":"High",
+    "reason":"Garcia, Humphrey and Baker has a 23.9% PO delay rate and 78 recorded risk events totaling $4,926,179 in estimated impact (reliability score: 0.69). Recommend sourcing a qualified backup supplier for this category before the next contract renewal.",
+    "financial_relevance_usd":4926178.9299999997
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=489 @ WH-Singapore-So-039",
+    "priority":"High",
+    "reason":"On-hand stock (28 units) is at or below the safety-stock floor (269 units) at WH-Singapore-So-039, with only ~0.8 days of supply remaining at current demand.",
+    "financial_relevance_usd":26904.64
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=176 @ WH-Mexico-Lisat-015",
+    "priority":"High",
+    "reason":"On-hand stock (38 units) is at or below the safety-stock floor (177 units) at WH-Mexico-Lisat-015, with only ~1.7 days of supply remaining at current demand.",
+    "financial_relevance_usd":13671.26
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=80 @ WH-China-Wilker-006",
+    "priority":"High",
+    "reason":"On-hand stock (3 units) is at or below the safety-stock floor (10 units) at WH-China-Wilker-006, with only ~1.9 days of supply remaining at current demand.",
+    "financial_relevance_usd":2650.98
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=309 @ WH-UAE-North Je-002",
+    "priority":"High",
+    "reason":"On-hand stock (3 units) is at or below the safety-stock floor (14 units) at WH-UAE-North Je-002, with only ~1.7 days of supply remaining at current demand.",
+    "financial_relevance_usd":2293.53
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=263 @ WH-Canada-Lake -038",
+    "priority":"High",
+    "reason":"On-hand stock (13 units) is at or below the safety-stock floor (58 units) at WH-Canada-Lake -038, with only ~1.5 days of supply remaining at current demand.",
+    "financial_relevance_usd":1270.75
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=487 @ WH-India-New Je-036",
+    "priority":"High",
+    "reason":"On-hand stock (12 units) is at or below the safety-stock floor (68 units) at WH-India-New Je-036, with only ~1.2 days of supply remaining at current demand.",
+    "financial_relevance_usd":1053.84
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=293 @ WH-Singapore-La-040",
+    "priority":"High",
+    "reason":"On-hand stock (3 units) is at or below the safety-stock floor (58 units) at WH-Singapore-La-040, with only ~0.5 days of supply remaining at current demand.",
+    "financial_relevance_usd":961.68
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=559 @ WH-UK-North Noa-033",
+    "priority":"High",
+    "reason":"On-hand stock (9 units) is at or below the safety-stock floor (90 units) at WH-UK-North Noa-033, with only ~0.8 days of supply remaining at current demand.",
+    "financial_relevance_usd":872.19
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=431 @ WH-UK-Ericmouth-043",
+    "priority":"High",
+    "reason":"On-hand stock (5 units) is at or below the safety-stock floor (33 units) at WH-UK-Ericmouth-043, with only ~1.5 days of supply remaining at current demand.",
+    "financial_relevance_usd":743.8
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=338 @ WH-Mexico-Lisat-015",
+    "priority":"High",
+    "reason":"On-hand stock (7 units) is at or below the safety-stock floor (85 units) at WH-Mexico-Lisat-015, with only ~0.8 days of supply remaining at current demand.",
+    "financial_relevance_usd":524.79
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=346 @ WH-India-East L-024",
+    "priority":"High",
+    "reason":"On-hand stock (1 units) is at or below the safety-stock floor (10 units) at WH-India-East L-024, with only ~1.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":398.08
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=366 @ WH-India-New Je-036",
+    "priority":"High",
+    "reason":"On-hand stock (1 units) is at or below the safety-stock floor (8 units) at WH-India-New Je-036, with only ~1.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":356.65
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=384 @ WH-China-Adamsb-008",
+    "priority":"High",
+    "reason":"On-hand stock (8 units) is at or below the safety-stock floor (33 units) at WH-China-Adamsb-008, with only ~1.8 days of supply remaining at current demand.",
+    "financial_relevance_usd":286.32
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=178 @ WH-Singapore-So-039",
+    "priority":"High",
+    "reason":"On-hand stock (1 units) is at or below the safety-stock floor (11 units) at WH-Singapore-So-039, with only ~1.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":116.9
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=52 @ WH-Australia-Ne-019",
+    "priority":"High",
+    "reason":"On-hand stock (1 units) is at or below the safety-stock floor (6 units) at WH-Australia-Ne-019, with only ~1.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":91.09
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=525 @ WH-UK-Cassandra-011",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (120 units) at WH-UK-Cassandra-011, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=376 @ WH-Brazil-Port -042",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (208 units) at WH-Brazil-Port -042, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=40 @ WH-Australia-No-004",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (15 units) at WH-Australia-No-004, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=568 @ WH-Vietnam-Tash-014",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (9 units) at WH-Vietnam-Tash-014, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=498 @ WH-UAE-North Je-002",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (18 units) at WH-UAE-North Je-002, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=470 @ WH-UK-North Noa-033",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (9 units) at WH-UK-North Noa-033, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=408 @ WH-India-East L-024",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (14 units) at WH-India-East L-024, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=290 @ WH-Germany-Herr-001",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (21 units) at WH-Germany-Herr-001, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=192 @ WH-UK-Lake Robe-022",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (9 units) at WH-UK-Lake Robe-022, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Inventory",
+    "action":"Emergency Replenishment",
+    "entity":"product_id=110 @ WH-India-East L-024",
+    "priority":"High",
+    "reason":"On-hand stock (0 units) is at or below the safety-stock floor (8 units) at WH-India-East L-024, with only ~0.0 days of supply remaining at current demand.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Perry, Gonzalez and Frank Logistics",
+    "priority":"Medium",
+    "reason":"Perry, Gonzalez and Frank Logistics (Air) shows a 25.9% delay rate across 5279 shipments vs the network average of 17.4%, at an average cost of $392.09\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Harrison, Bradshaw and Davis Logistics",
+    "priority":"Medium",
+    "reason":"Harrison, Bradshaw and Davis Logistics (Road) shows a 25.8% delay rate across 5450 shipments vs the network average of 17.4%, at an average cost of $393.76\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Dean, Martin and Clements Logistics",
+    "priority":"Medium",
+    "reason":"Dean, Martin and Clements Logistics (Air) shows a 25.7% delay rate across 5455 shipments vs the network average of 17.4%, at an average cost of $386.18\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Turner PLC Logistics",
+    "priority":"Medium",
+    "reason":"Turner PLC Logistics (Road) shows a 25.4% delay rate across 5419 shipments vs the network average of 17.4%, at an average cost of $379.14\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Johnson-Johnson Logistics",
+    "priority":"Medium",
+    "reason":"Johnson-Johnson Logistics (Road) shows a 24.9% delay rate across 5461 shipments vs the network average of 17.4%, at an average cost of $383.72\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Hernandez-White Logistics",
+    "priority":"Medium",
+    "reason":"Hernandez-White Logistics (Sea) shows a 23.1% delay rate across 5342 shipments vs the network average of 17.4%, at an average cost of $418.42\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Logan-Ramirez Logistics",
+    "priority":"Medium",
+    "reason":"Logan-Ramirez Logistics (Road) shows a 23.0% delay rate across 5512 shipments vs the network average of 17.4%, at an average cost of $399.86\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Silva, Tucker and Edwards Logistics",
+    "priority":"Medium",
+    "reason":"Silva, Tucker and Edwards Logistics (Rail) shows a 22.8% delay rate across 5385 shipments vs the network average of 17.4%, at an average cost of $404.34\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Harris and Sons Logistics",
+    "priority":"Medium",
+    "reason":"Harris and Sons Logistics (Road) shows a 21.7% delay rate across 5377 shipments vs the network average of 17.4%, at an average cost of $419.18\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Moran-Woods Logistics",
+    "priority":"Medium",
+    "reason":"Moran-Woods Logistics (Road) shows a 20.6% delay rate across 5243 shipments vs the network average of 17.4%, at an average cost of $421.41\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Colon-Conley Logistics",
+    "priority":"Medium",
+    "reason":"Colon-Conley Logistics (Road) shows a 20.2% delay rate across 5339 shipments vs the network average of 17.4%, at an average cost of $397.50\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Morris Inc Logistics",
+    "priority":"Medium",
+    "reason":"Morris Inc Logistics (Road) shows a 19.5% delay rate across 5507 shipments vs the network average of 17.4%, at an average cost of $368.82\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Simmons, Richmond and Reynolds Logistics",
+    "priority":"Medium",
+    "reason":"Simmons, Richmond and Reynolds Logistics (Sea) shows a 19.1% delay rate across 5370 shipments vs the network average of 17.4%, at an average cost of $399.88\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  },
+  {
+    "category":"Logistics",
+    "action":"Review Carrier \/ Reroute Volume",
+    "entity":"Bond-Banks Logistics",
+    "priority":"Medium",
+    "reason":"Bond-Banks Logistics (Road) shows a 17.9% delay rate across 5400 shipments vs the network average of 17.4%, at an average cost of $388.15\/shipment. Recommend reviewing this carrier's contracted SLA or shifting volume to a better-performing alternative on this mode.",
+    "financial_relevance_usd":0.0
+  }
+]

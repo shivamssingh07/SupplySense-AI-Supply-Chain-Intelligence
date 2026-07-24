@@ -90,11 +90,13 @@ models/*.onnx
 # -----------------------------
 # Generated Reports
 # -----------------------------
-reports/*.csv
-reports/*.json
 reports/ml_results/
 reports/figures/
 reports/charts/
+
+# Keep these reports in Git
+!reports/ai_recommendations.json
+!reports/ml_leaderboard.csv
 
 # -----------------------------
 # Generated Data

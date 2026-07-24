@@ -1,0 +1,16 @@
+task,model,n_train,n_test,MAE,RMSE,MAPE,Precision,Recall,F1,ROC_AUC
+demand_forecasting,RandomForest,82800,43200,28.6787,162.2929,13.0906,,,,
+demand_forecasting,XGBoost,82800,43200,29.9159,230.341,13.1614,,,,
+demand_forecasting,LightGBM,82800,43200,31.5895,233.4687,13.6143,,,,
+delay_prediction,RandomForest,89861,45119,,,,0.2595,0.6769,0.3752,0.6943
+delay_prediction,XGBoost,89861,45119,,,,0.2568,0.646,0.3675,0.6869
+delay_prediction,LightGBM,89861,45119,,,,0.2602,0.6374,0.3695,0.6881
+delay_prediction,CatBoost,89861,45119,,,,0.257,0.689,0.3744,0.6945
+supplier_risk,RandomForest,120,30,,,,0.7778,0.7,0.7368,0.895
+supplier_risk,XGBoost,120,30,,,,0.7778,0.7,0.7368,0.935
+supplier_risk,LightGBM,120,30,,,,0.7778,0.7,0.7368,0.93
+supplier_risk,CatBoost,120,30,,,,0.7778,0.7,0.7368,0.905
+stockout_prediction,RandomForest,22400,5600,,,,0.0143,0.2366,0.0269,0.4509
+stockout_prediction,XGBoost,22400,5600,,,,0.0146,0.2366,0.0275,0.4599
+stockout_prediction,LightGBM,22400,5600,,,,0.0152,0.2473,0.0286,0.4843
+stockout_prediction,CatBoost,22400,5600,,,,0.0163,0.3441,0.0312,0.4882
