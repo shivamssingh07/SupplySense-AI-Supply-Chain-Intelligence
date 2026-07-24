@@ -22,7 +22,12 @@ import plotly.express as px
 import plotly.graph_objects as go
 
 from src.config.settings import DB_PATH, REPORTS_DIR
+from run_pipeline import main as build_pipeline
+from pathlib import Path
 
+if not Path(DB_PATH).exists():
+    st.info("Building SupplySense database... Please wait.")
+    build_pipeline()
 # ---------------------------------------------------------------------------
 # Page config + dark enterprise theme
 # ---------------------------------------------------------------------------
